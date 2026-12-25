@@ -1,0 +1,16 @@
+Agent_ID,Agent_Name,Region,Hire_Date,Retention_Target_Pct
+AGT-01,Sarah Jenkins,Northeast,2021-03-15,85
+AGT-02,Michael Vance,Northeast,2020-07-01,88
+AGT-03,Claire Tremblay,Northeast,2022-01-10,82
+AGT-04,David O'Connor,Northeast,2021-09-20,84
+AGT-05,Marcus Brooks,South,2020-11-12,87
+AGT-06,Elena Morales,South,2021-06-18,85
+AGT-07,Tyler Henderson,South,2022-05-09,81
+AGT-08,Brittany Hayes,South,2023-04-14,80
+AGT-09,Jason Wu,West,2020-04-22,89
+AGT-10,Liam MacLeod,West,2021-08-30,84
+AGT-11,Sofia Alvarez,West,2022-03-11,83
+AGT-12,Nathaniel Cole,West,2022-10-03,81
+AGT-13,Andrew Sullivan,Midwest,2020-09-14,86
+AGT-14,Natalie Roy,Midwest,2021-12-01,83
+AGT-15,Kevin Patel,Midwest,2022-08-15,82

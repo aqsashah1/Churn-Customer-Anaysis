@@ -1,0 +1,1001 @@
+Subscription_ID,Billing_Date,Customer_ID,Plan_ID,Agent_ID,Contract_Type,Tenure_Months,Discount_Rate,Payment_Method,Tech_Support,Support_Tickets,Is_Churned,Churn_Date,Churn_Reason
+SUB-20001,2025-11-09,CUST-1319,PLN-101,AGT-06,Month-To-Month,50,0,ACH,No,1,No,,Active
+SUB-20002,2024-10-25,CUST-1105,PLN-102,AGT-10,Month-To-Month,,0,Credit Card,No,4,Yes,2025-04-30,Poor Support Experience
+SUB-20003,2025-02-10,CUST-1147,PLN-102,AGT-04,One Year,46,0.25,Corporate Card,No,2,No,,Active
+SUB-20004,2024-03-15,CUST-1094,PLN-101,AGT-06,Month-To-Month,10,0,Mailed Check,Yes,1,No,,Active
+SUB-20005,2024-02-07,CUST-1028,PLN-103,AGT-06,Month-To-Month,12,0.05,ACH,Yes,2,Yes,,Poor Support Experience
+SUB-20006,2024-09-22,CUST-1163,PLN-102,AGT-07,One Year,47,0.05,Corporate Card,No,3,No,,Active
+SUB-20007,2025-07-07,CUST-1203,PLN-102,AGT-04,Month-To-Month,22,0.05,Electronic Check,No,3,No,,Active
+SUB-20008,2024-12-29,CUST-1294,PLN-102,AGT-04,Month-To-Month,16,0.2,Electronic Check,Yes,1,No,,Active
+SUB-20009,2025-08-02,CUST-1317,PLN-101,AGT-02,One Year,8,0.1,Electronic Check,Yes,2,No,,Active
+SUB-20010,2024-10-06,CUST-1269,PLN-106,AGT-11,Month-To-Month,6,0,Electronic Check,No,1,Yes,2025-08-30,Competitor Offer
+SUB-20011,2024-01-18,CUST-1204,PLN-103,AGT-06,Month-To-Month,56,0,Electronic Check,Yes,3,No,,Active
+SUB-20012,2025-02-16,CUST-1088,PLN-101,AGT-05,Month-To-Month,59,0,ACH,No,2,No,,Active
+SUB-20013,2024-10-19,CUST-1260,PLN-104,AGT-05,Month-To-Month,,0.1,Credit Card,Yes,1,No,,Active
+SUB-20014,2024-06-03,CUST-1058,PLN-103,AGT-07,One Year,37,0.05,Electronic Check,No,1,No,,Active
+SUB-20015,2025-04-04,CUST-1222,PLN-101,AGT-08,Two Year,44,0,Electronic Check,Yes,0,No,,Active
+SUB-20016,2025-11-09,CUST-1041,PLN-105,AGT-03,Month-To-Month,29,0,Credit Card,Yes,2,No,,Active
+SUB-20017,2025-08-27,CUST-1147,PLN-102,AGT-11,Month-To-Month,33,0.15,Credit Card,No,1,No,,Active
+SUB-20018,2025-05-28,CUST-1184,PLN-102,AGT-13,One Year,37,0.05,Mailed Check,Yes,5,No,,Active
+SUB-20019,2024-02-02,CUST-1249,PLN-104,AGT-08,Month-To-Month,6,0.15,Credit Card,No,1,No,,Active
+SUB-20020,2024-01-18,CUST-1183,PLN-103,AGT-09,One Year,38,0.05,Electronic Check,No,4,No,,Active
+SUB-20021,2024-08-30,CUST-1055,PLN-104,AGT-13,Two Year,12,0.25,Electronic Check,Yes,1,No,,Active
+SUB-20022,2025-02-03,CUST-1075,PLN-106,AGT-13,Month-To-Month,50,0.05,Corporate Card,No,2,No,,Active
+SUB-20023,2025-02-06,CUST-1216,PLN-101,AGT-04,Month-To-Month,46,0.05,ACH,No,0,Yes,2025-10-11,Poor Support Experience
+SUB-20024,2024-01-28,CUST-1280,PLN-102,AGT-14,Month-To-Month,44,0,Mailed Check,No,1,No,,Active
+SUB-20025,2024-02-10,CUST-1322,PLN-103,AGT-06,One Year,40,0,Electronic Check,Yes,3,No,,Active
+SUB-20026,2024-06-04,CUST-1292,PLN-106,AGT-02,One Year,7,0,Credit Card,No,0,No,,Active
+SUB-20027,2024-05-16,CUST-1239,PLN-105,AGT-02,Month-To-Month,,0.05,Mailed Check,Yes,4,Yes,2024-11-09,High Monthly Price
+SUB-20028,2025-11-15,CUST-1169,PLN-102,AGT-04,Month-To-Month,,0.1,Electronic Check,No,1,Yes,2024-03-29,Competitor Offer
+SUB-20029,2025-05-31,CUST-1103,PLN-102,AGT-13,Month-To-Month,39,0.1,ACH,No,2,No,,Active
+SUB-20030,2024-06-12,CUST-1322,PLN-101,AGT-11,Month-To-Month,46,0.15,Electronic Check,No,3,No,,Active
+SUB-20031,2025-08-07,CUST-1175,PLN-102,AGT-11,Month-To-Month,21,0,Credit Card,Yes,3,No,,Active
+SUB-20032,2025-06-08,CUST-1008,PLN-103,AGT-08,One Year,7,0.05,Credit Card,Yes,3,No,,Active
+SUB-20033,2024-05-11,CUST-1316,PLN-102,AGT-13,One Year,48,0.1,Credit Card,No,0,No,,Active
+SUB-20034,2025-04-27,CUST-1051,PLN-106,AGT-05,Two Year,48,0,Electronic Check,No,1,No,,Active
+SUB-20035,2024-02-15,CUST-1258,PLN-106,AGT-13,Month-To-Month,35,0,Corporate Card,Yes,3,No,,Active
+SUB-20036,2025-12-19,CUST-1050,PLN-102,AGT-01,Month-To-Month,27,0.05,Corporate Card,No,0,No,,Active
+SUB-20037,2024-05-15,CUST-1074,PLN-101,AGT-06,Month-To-Month,43,0,Credit Card,Yes,2,No,,Active
+SUB-20038,2025-09-27,CUST-1052,PLN-102,AGT-13,One Year,14,0.1,ACH,Yes,1,No,,Active
+SUB-20039,2025-09-14,CUST-1259,PLN-103,AGT-04,Month-To-Month,11,0,ACH,No,2,Yes,2025-09-19,Service Outages
+SUB-20040,2025-09-06,CUST-1286,PLN-106,AGT-09,Month-To-Month,39,0,Corporate Card,No,3,No,,Active
+SUB-20041,2025-03-22,CUST-1250,PLN-103,AGT-15,Two Year,35,0.1,Credit Card,No,1,No,,Active
+SUB-20042,2024-03-27,CUST-1107,PLN-103,AGT-14,Two Year,24,0,Electronic Check,No,0,No,,Active
+SUB-20043,2025-12-08,CUST-1051,PLN-103,AGT-06,Month-To-Month,20,0.1,Electronic Check,No,1,Yes,2025-11-03,High Monthly Price
+SUB-20044,2024-07-20,CUST-1255,PLN-104,AGT-03,One Year,42,0,Electronic Check,No,3,Yes,2024-10-11,Relocation
+SUB-20045,2024-04-21,CUST-1184,PLN-101,AGT-08,Month-To-Month,13,0,Credit Card,No,3,Yes,2025-04-10,Competitor Offer
+SUB-20046,2024-05-02,CUST-1110,PLN-105,AGT-08,Month-To-Month,43,0,Electronic Check,Yes,2,Yes,2024-04-09,Poor Support Experience
+SUB-20047,2025-07-23,CUST-1343,PLN-101,AGT-12,Month-To-Month,21,0,Credit Card,Yes,1,No,,Active
+SUB-20048,2025-11-18,CUST-1099,PLN-102,AGT-10,Month-To-Month,34,0.25,Electronic Check,No,3,No,,Active
+SUB-20049,2024-12-09,CUST-1221,PLN-104,AGT-08,Month-To-Month,11,0,Electronic Check,No,4,No,,Active
+SUB-20050,2025-07-04,CUST-1056,PLN-101,AGT-09,Two Year,52,0.15,ACH,No,1,No,,Active
+SUB-20051,2024-12-19,CUST-1220,PLN-106,AGT-06,Two Year,23,0,Corporate Card,No,1,No,,Active
+SUB-20052,2025-05-03,CUST-1275,PLN-101,AGT-09,One Year,35,0,Electronic Check,Yes,2,No,,Active
+SUB-20053,2024-05-18,CUST-1325,PLN-106,AGT-10,Two Year,48,0,Mailed Check,No,1,No,,Active
+SUB-20054,2024-04-21,CUST-1273,PLN-102,AGT-04,Two Year,36,0.05,Mailed Check,No,0,No,,Active
+SUB-20055,2025-09-22,CUST-1200,PLN-101,AGT-07,One Year,20,0.25,ACH,Yes,0,No,,Active
+SUB-20056,2025-08-20,CUST-1005,PLN-104,AGT-03,Month-To-Month,17,0,Credit Card,No,1,No,,Active
+SUB-20057,2024-08-04,CUST-1118,PLN-103,AGT-14,Month-To-Month,41,0,ACH,Yes,2,No,,Active
+SUB-20058,2025-03-16,CUST-1256,PLN-103,AGT-02,Month-To-Month,31,0.1,Credit Card,No,0,No,,Active
+SUB-20059,2025-04-24,CUST-1286,PLN-106,AGT-13,Month-To-Month,20,0,Credit Card,No,2,No,,Active
+SUB-20060,2024-06-13,CUST-1335,PLN-101,AGT-10,Month-To-Month,23,0,Corporate Card,Yes,0,No,,Active
+SUB-20061,2024-03-20,CUST-1182,PLN-104,AGT-08,Month-To-Month,14,0,Electronic Check,No,2,No,,Active
+SUB-20062,2024-12-18,CUST-1179,PLN-102,AGT-02,Month-To-Month,44,0.1,Mailed Check,No,5,Yes,2024-03-23,High Monthly Price
+SUB-20063,2025-07-02,CUST-1217,PLN-104,AGT-05,Month-To-Month,19,0.15,Mailed Check,Yes,1,No,,Active
+SUB-20064,2025-05-29,CUST-1271,PLN-102,AGT-13,Month-To-Month,10,0.1,Credit Card,Yes,0,No,,Active
+SUB-20065,2024-03-04,CUST-1129,PLN-106,AGT-09,Month-To-Month,31,0,Credit Card,No,2,No,,Active
+SUB-20066,2025-02-16,CUST-1087,PLN-105,AGT-12,One Year,7,0,Electronic Check,No,1,No,,Active
+SUB-20067,2025-03-10,CUST-1103,PLN-104,AGT-07,Two Year,2,0.05,ACH,No,3,No,,Active
+SUB-20068,2025-12-25,CUST-1265,PLN-104,AGT-10,Month-To-Month,20,0.1,Credit Card,No,0,No,,Active
+SUB-20069,2025-02-10,CUST-1215,PLN-103,AGT-07,Month-To-Month,38,0.05,ACH,Yes,0,No,,Active
+SUB-20070,2025-01-06,CUST-1184,PLN-104,AGT-01,Two Year,39,0,Credit Card,No,2,No,,Active
+SUB-20071,2024-12-05,CUST-1077,PLN-101,AGT-15,Two Year,29,0,Mailed Check,No,1,No,,Active
+SUB-20072,2025-12-18,CUST-1205,PLN-105,AGT-07,Month-To-Month,30,0.15,Electronic Check,No,3,No,,Active
+SUB-20073,2024-09-01,CUST-1276,PLN-104,AGT-09,Month-To-Month,56,0.05,Credit Card,Yes,0,Yes,2025-08-18,Relocation
+SUB-20074,2024-08-02,CUST-1071,PLN-104,AGT-02,Month-To-Month,37,0.1,ACH,No,0,Yes,2025-05-16,Competitor Offer
+SUB-20075,2025-07-14,CUST-1179,PLN-104,AGT-13,One Year,31,0,ACH,No,1,No,,Active
+SUB-20076,2024-07-24,CUST-1159,PLN-102,AGT-01,One Year,59,0,Credit Card,No,1,No,,Active
+SUB-20077,2025-08-12,CUST-1275,PLN-101,AGT-10,Two Year,52,0,Corporate Card,No,0,No,,Active
+SUB-20078,2024-11-01,CUST-1235,PLN-104,AGT-12,Month-To-Month,40,0.05,Mailed Check,Yes,1,No,,Active
+SUB-20079,2024-07-08,CUST-1145,PLN-101,AGT-05,Two Year,1,0.15,ACH,Yes,7,Yes,2025-12-24,Poor Support Experience
+SUB-20080,2025-10-11,CUST-1336,PLN-103,AGT-13,Month-To-Month,12,0,Mailed Check,No,0,No,,Active
+SUB-20081,2025-05-11,CUST-1063,PLN-102,AGT-08,Two Year,54,0,Electronic Check,Yes,3,No,,Active
+SUB-20082,2025-06-02,CUST-1259,PLN-101,AGT-04,Month-To-Month,38,0.05,Electronic Check,No,1,Yes,2024-07-22,High Monthly Price
+SUB-20083,2025-01-08,CUST-1036,PLN-106,AGT-06,Two Year,35,0.1,Corporate Card,Yes,1,No,,Active
+SUB-20084,2025-10-06,CUST-1126,PLN-103,AGT-13,One Year,40,0,Electronic Check,Yes,2,Yes,,High Monthly Price
+SUB-20085,2024-05-31,CUST-1076,PLN-105,AGT-06,Month-To-Month,26,0,ACH,No,1,No,,Active
+SUB-20086,2024-12-15,CUST-1316,PLN-104,AGT-15,One Year,12,0.15,Mailed Check,No,2,No,,Active
+SUB-20087,2025-09-28,CUST-1148,PLN-101,AGT-04,Month-To-Month,13,0.15,ACH,No,0,Yes,2025-03-01,Poor Support Experience
+SUB-20088,2025-03-07,CUST-1195,PLN-105,AGT-08,Month-To-Month,44,0,Electronic Check,No,3,No,,Active
+SUB-20089,2025-10-31,CUST-1277,PLN-102,AGT-07,One Year,17,0.1,ACH,Yes,3,Yes,2025-08-20,Competitor Offer
+SUB-20090,2025-03-15,CUST-1239,PLN-102,AGT-08,Month-To-Month,1,0.1,Corporate Card,No,1,Yes,2024-09-15,Competitor Offer
+SUB-20091,2024-10-26,CUST-1225,PLN-104,AGT-01,One Year,60,0.05,Credit Card,No,3,Yes,2025-04-22,High Monthly Price
+SUB-20092,2024-03-03,CUST-1239,PLN-104,AGT-08,Month-To-Month,41,0.1,Credit Card,Yes,0,Yes,2024-01-24,Poor Support Experience
+SUB-20093,2025-06-14,CUST-1107,PLN-101,AGT-12,One Year,25,0.1,Credit Card,No,0,No,,Active
+SUB-20094,2025-10-06,CUST-1350,PLN-104,AGT-12,Two Year,23,0,Electronic Check,No,0,No,,Active
+SUB-20095,2024-02-22,CUST-1096,PLN-103,AGT-05,Two Year,42,0.1,Electronic Check,Yes,1,No,,Active
+SUB-20096,2024-04-09,CUST-1145,PLN-104,AGT-02,Month-To-Month,31,0.1,Credit Card,Yes,0,No,,Active
+SUB-20097,2024-02-08,CUST-1139,PLN-101,AGT-01,Two Year,22,0.2,Corporate Card,Yes,1,No,,Active
+SUB-20098,2024-09-05,CUST-1008,PLN-106,AGT-10,One Year,47,0.1,Electronic Check,No,1,No,,Active
+SUB-20099,2025-04-15,CUST-1181,PLN-104,AGT-10,Month-To-Month,25,0,Corporate Card,No,2,Yes,2024-01-18,Competitor Offer
+SUB-20100,2024-12-08,CUST-1101,PLN-101,AGT-01,Two Year,5,0.1,ACH,Yes,0,No,,Active
+SUB-20101,2024-01-01,CUST-1300,PLN-101,AGT-05,Month-To-Month,7,0,Credit Card,No,1,No,,Active
+SUB-20102,2025-09-25,CUST-1195,PLN-106,AGT-12,Month-To-Month,57,0,Mailed Check,Yes,2,No,,Active
+SUB-20103,2024-04-11,CUST-1288,PLN-102,AGT-15,One Year,37,0.1,Mailed Check,No,2,No,,Active
+SUB-20104,2024-11-25,CUST-1130,PLN-103,AGT-15,One Year,21,0,Electronic Check,No,4,Yes,2025-03-13,Competitor Offer
+SUB-20105,2025-10-07,CUST-1035,PLN-102,AGT-06,Month-To-Month,18,0.1,Electronic Check,Yes,1,No,,Active
+SUB-20106,2025-04-27,CUST-1038,PLN-105,AGT-07,Month-To-Month,4,0.2,ACH,No,2,No,,Active
+SUB-20107,2024-07-01,CUST-1005,PLN-104,AGT-03,Month-To-Month,13,0.25,Electronic Check,Yes,2,No,,Active
+SUB-20108,2025-10-24,CUST-1103,PLN-104,AGT-09,Month-To-Month,60,0.05,Electronic Check,No,0,No,,Active
+SUB-20109,2025-04-23,CUST-1142,PLN-105,AGT-09,Month-To-Month,44,0.1,Electronic Check,Yes,3,No,,Active
+SUB-20110,2024-09-28,CUST-1235,PLN-104,AGT-10,One Year,34,0.05,Credit Card,Yes,2,No,,Active
+SUB-20111,2025-01-27,CUST-1343,PLN-102,AGT-07,Month-To-Month,4,0,Electronic Check,No,2,No,,Active
+SUB-20112,2025-12-16,CUST-1063,PLN-105,AGT-01,Month-To-Month,59,0.15,Electronic Check,No,2,No,,Active
+SUB-20113,2025-07-14,CUST-1288,PLN-101,AGT-11,Month-To-Month,,0.15,Credit Card,No,1,No,,Active
+SUB-20114,2024-07-02,CUST-1335,PLN-103,AGT-08,Month-To-Month,6,0,Electronic Check,No,0,No,,Active
+SUB-20115,2025-06-04,CUST-1059,PLN-101,AGT-01,Two Year,46,0.15,ACH,No,0,No,,Active
+SUB-20116,2025-02-11,CUST-1236,PLN-102,AGT-15,Month-To-Month,3,0.2,Electronic Check,Yes,0,No,,Active
+SUB-20117,2024-01-06,CUST-1157,PLN-105,AGT-12,One Year,39,0.05,Credit Card,Yes,1,No,,Active
+SUB-20118,2024-08-30,CUST-1279,PLN-102,AGT-14,Month-To-Month,21,0.15,Credit Card,No,0,No,,Active
+SUB-20119,2025-11-15,CUST-1250,PLN-102,AGT-04,One Year,41,0,Electronic Check,No,3,No,,Active
+SUB-20120,2025-02-12,CUST-1182,PLN-104,AGT-09,One Year,23,0.1,Mailed Check,No,1,No,,Active
+SUB-20121,2024-10-16,CUST-1322,PLN-101,AGT-03,Month-To-Month,29,0.2,ACH,No,3,Yes,2024-08-06,Relocation
+SUB-20122,2025-11-28,CUST-1349,PLN-104,AGT-02,Two Year,16,0,Mailed Check,Yes,1,No,,Active
+SUB-20123,2024-08-09,CUST-1246,PLN-101,AGT-05,Month-To-Month,51,0,Electronic Check,No,1,No,,Active
+SUB-20124,2025-07-09,CUST-1110,PLN-102,AGT-01,One Year,33,0,Credit Card,No,1,No,,Active
+SUB-20125,2024-07-12,CUST-1098,PLN-105,AGT-01,One Year,54,0,ACH,No,1,No,,Active
+SUB-20126,2025-12-04,CUST-1046,PLN-104,AGT-11,Month-To-Month,1,0.2,ACH,Yes,1,Yes,2024-10-10,Competitor Offer
+SUB-20127,2025-09-12,CUST-1102,PLN-101,AGT-07,Month-To-Month,21,0.2,Corporate Card,Yes,0,No,,Active
+SUB-20128,2025-10-15,CUST-1155,PLN-105,AGT-11,Month-To-Month,34,0,Corporate Card,Yes,0,No,,Active
+SUB-20129,2025-08-21,CUST-1176,PLN-102,AGT-01,Two Year,10,0,Credit Card,No,2,No,,Active
+SUB-20130,2024-03-29,CUST-1288,PLN-103,AGT-11,Two Year,47,0,Credit Card,No,2,No,,Active
+SUB-20131,2024-05-21,CUST-1213,PLN-102,AGT-01,One Year,38,0.05,ACH,No,0,No,,Active
+SUB-20132,2025-07-19,CUST-1088,PLN-103,AGT-13,Month-To-Month,18,0,Credit Card,No,3,Yes,2025-09-21,Poor Support Experience
+SUB-20133,2024-10-26,CUST-1314,PLN-102,AGT-14,Month-To-Month,42,0.1,Corporate Card,Yes,2,No,,Active
+SUB-20134,2024-12-10,CUST-1109,PLN-101,AGT-03,Two Year,36,0,Electronic Check,No,1,No,,Active
+SUB-20135,2024-05-04,CUST-1226,PLN-105,AGT-02,One Year,42,0.05,Mailed Check,Yes,0,No,,Active
+SUB-20136,2024-07-29,CUST-1143,PLN-104,AGT-05,Month-To-Month,2,0,Corporate Card,No,3,No,,Active
+SUB-20137,2024-01-08,CUST-1003,PLN-101,AGT-09,Month-To-Month,24,0.05,Electronic Check,Yes,2,No,,Active
+SUB-20138,2024-01-23,CUST-1288,PLN-102,AGT-10,Two Year,46,0.05,Credit Card,No,3,No,,Active
+SUB-20139,2024-10-21,CUST-1175,PLN-106,AGT-02,Two Year,30,0,Credit Card,No,0,No,,Active
+SUB-20140,2025-06-11,CUST-1039,PLN-105,AGT-10,Two Year,52,0.05,Electronic Check,No,1,No,,Active
+SUB-20141,2024-04-19,CUST-1169,PLN-104,AGT-06,Month-To-Month,59,0,ACH,No,2,Yes,,Competitor Offer
+SUB-20142,2024-10-23,CUST-1044,PLN-102,AGT-07,One Year,10,0,Corporate Card,No,1,No,,Active
+SUB-20143,2024-08-21,CUST-1031,PLN-104,AGT-12,Month-To-Month,27,0,Credit Card,No,2,No,,Active
+SUB-20144,2024-12-22,CUST-1165,PLN-105,AGT-11,Month-To-Month,39,0,Electronic Check,No,2,No,,Active
+SUB-20145,2025-11-24,CUST-1072,PLN-102,AGT-03,Month-To-Month,19,0.2,Credit Card,No,4,No,,Active
+SUB-20146,2025-08-02,CUST-1086,PLN-102,AGT-05,Month-To-Month,3,0.05,Mailed Check,Yes,1,No,,Active
+SUB-20147,2024-02-01,CUST-1048,PLN-103,AGT-11,Two Year,11,0.15,Electronic Check,No,2,No,,Active
+SUB-20148,2024-12-12,CUST-1020,PLN-106,AGT-12,Month-To-Month,59,0.1,Credit Card,Yes,1,No,,Active
+SUB-20149,2024-08-13,CUST-1201,PLN-103,AGT-13,Month-To-Month,42,0.2,Credit Card,Yes,3,No,,Active
+SUB-20150,2024-01-13,CUST-1341,PLN-102,AGT-15,Month-To-Month,42,0.05,ACH,Yes,2,No,,Active
+SUB-20151,2024-01-31,CUST-1030,PLN-104,AGT-05,Month-To-Month,,0.15,Electronic Check,No,3,Yes,2024-11-28,Service Outages
+SUB-20152,2024-04-12,CUST-1076,PLN-105,AGT-04,Month-To-Month,36,0,Electronic Check,Yes,1,No,,Active
+SUB-20153,2024-02-21,CUST-1006,PLN-101,AGT-06,Month-To-Month,17,0,Electronic Check,No,2,No,,Active
+SUB-20154,2025-02-11,CUST-1325,PLN-105,AGT-15,Month-To-Month,35,0,ACH,Yes,1,No,,Active
+SUB-20155,2025-02-02,CUST-1179,PLN-102,AGT-14,Month-To-Month,1,0,Mailed Check,Yes,2,No,,Active
+SUB-20156,2025-02-12,CUST-1159,PLN-106,AGT-02,One Year,50,0,Credit Card,No,3,No,,Active
+SUB-20157,2024-03-16,CUST-1201,PLN-102,AGT-08,Month-To-Month,31,0.05,Corporate Card,Yes,0,Yes,2025-12-17,Relocation
+SUB-20158,2024-05-22,CUST-1183,PLN-105,AGT-02,One Year,,0,Electronic Check,No,3,Yes,2025-05-28,Relocation
+SUB-20159,2024-04-14,CUST-1278,PLN-104,AGT-06,Two Year,36,0.1,ACH,Yes,2,No,,Active
+SUB-20160,2025-08-15,CUST-1241,PLN-103,AGT-01,Month-To-Month,12,0,Mailed Check,Yes,3,Yes,2025-12-20,Competitor Offer
+SUB-20161,2024-09-06,CUST-1102,PLN-103,AGT-07,Two Year,55,0,Electronic Check,No,1,Yes,2025-05-09,Service Outages
+SUB-20162,2025-09-14,CUST-1011,PLN-104,AGT-02,Month-To-Month,45,0,Electronic Check,No,2,Yes,2025-12-19,Competitor Offer
+SUB-20163,2025-07-25,CUST-1247,PLN-101,AGT-03,One Year,41,0.05,Corporate Card,No,2,No,,Active
+SUB-20164,2024-04-14,CUST-1058,PLN-102,AGT-14,Two Year,33,0,Electronic Check,No,2,No,,Active
+SUB-20165,2024-08-07,CUST-1350,PLN-105,AGT-03,Month-To-Month,24,0.25,Electronic Check,No,0,Yes,2025-09-20,Poor Support Experience
+SUB-20166,2024-07-20,CUST-1035,PLN-103,AGT-07,One Year,60,0.05,Electronic Check,Yes,0,No,,Active
+SUB-20167,2024-08-05,CUST-1062,PLN-101,AGT-13,Two Year,50,0,Electronic Check,No,1,No,,Active
+SUB-20168,2025-07-06,CUST-1341,PLN-101,AGT-08,Month-To-Month,1,0,ACH,No,2,No,,Active
+SUB-20169,2024-10-26,CUST-1303,PLN-101,AGT-15,One Year,44,0.05,Credit Card,No,2,No,,Active
+SUB-20170,2024-06-13,CUST-1100,PLN-103,AGT-12,Month-To-Month,22,0,ACH,Yes,1,No,,Active
+SUB-20171,2024-04-17,CUST-1038,PLN-103,AGT-01,Month-To-Month,26,0.1,Corporate Card,No,2,No,,Active
+SUB-20172,2024-10-15,CUST-1345,PLN-103,AGT-10,Month-To-Month,60,0.05,Credit Card,No,1,Yes,2025-05-03,High Monthly Price
+SUB-20173,2024-01-24,CUST-1052,PLN-101,AGT-13,Month-To-Month,44,0.05,Electronic Check,No,0,No,,Active
+SUB-20174,2024-12-18,CUST-1273,PLN-101,AGT-07,Month-To-Month,54,0,Electronic Check,No,0,Yes,2025-02-17,High Monthly Price
+SUB-20175,2024-01-12,CUST-1165,PLN-101,AGT-14,Two Year,46,0.05,Electronic Check,No,2,No,,Active
+SUB-20176,2024-03-02,CUST-1233,PLN-101,AGT-11,Two Year,2,0,ACH,No,2,No,,Active
+SUB-20177,2024-07-16,CUST-1234,PLN-102,AGT-10,Month-To-Month,17,0.1,Electronic Check,Yes,2,Yes,2025-05-20,Poor Support Experience
+SUB-20178,2025-11-17,CUST-1046,PLN-103,AGT-03,Month-To-Month,59,0.15,Electronic Check,Yes,0,No,,Active
+SUB-20179,2024-11-14,CUST-1310,PLN-102,AGT-10,Month-To-Month,46,0,Mailed Check,Yes,2,Yes,2024-03-09,Poor Support Experience
+SUB-20180,2025-08-20,CUST-1273,PLN-106,AGT-08,Two Year,19,0.05,Electronic Check,No,1,No,,Active
+SUB-20181,2024-12-27,CUST-1065,PLN-105,AGT-03,One Year,33,0,Electronic Check,No,2,No,,Active
+SUB-20182,2024-08-08,CUST-1285,PLN-101,AGT-10,Two Year,34,0.05,Electronic Check,No,1,No,,Active
+SUB-20183,2025-09-21,CUST-1064,PLN-104,AGT-01,Month-To-Month,54,0.05,Credit Card,No,5,No,,Active
+SUB-20184,2025-10-04,CUST-1164,PLN-106,AGT-02,Month-To-Month,15,0,Credit Card,No,2,Yes,2024-03-21,Competitor Offer
+SUB-20185,2024-10-15,CUST-1339,PLN-102,AGT-06,One Year,2,0,Corporate Card,No,2,No,,Active
+SUB-20186,2024-09-14,CUST-1157,PLN-102,AGT-06,Two Year,59,0.15,Electronic Check,No,1,No,,Active
+SUB-20187,2025-06-13,CUST-1273,PLN-102,AGT-08,Month-To-Month,36,0,Electronic Check,Yes,0,No,,Active
+SUB-20188,2025-09-02,CUST-1215,PLN-103,AGT-15,One Year,12,0.05,Corporate Card,Yes,0,No,,Active
+SUB-20189,2024-09-17,CUST-1251,PLN-106,AGT-13,Month-To-Month,10,0,Credit Card,No,1,No,,Active
+SUB-20190,2024-12-17,CUST-1224,PLN-103,AGT-11,One Year,38,0,Credit Card,No,1,Yes,2024-12-19,High Monthly Price
+SUB-20191,2024-02-18,CUST-1171,PLN-102,AGT-08,One Year,42,0.15,Electronic Check,No,0,No,,Active
+SUB-20192,2024-01-22,CUST-1118,PLN-106,AGT-01,One Year,58,0,Credit Card,No,1,No,,Active
+SUB-20193,2025-12-06,CUST-1112,PLN-102,AGT-10,Two Year,36,0,Mailed Check,No,1,Yes,2025-05-03,High Monthly Price
+SUB-20194,2024-05-26,CUST-1079,PLN-106,AGT-02,Two Year,8,0.1,Credit Card,No,3,No,,Active
+SUB-20195,2024-09-18,CUST-1312,PLN-103,AGT-13,Month-To-Month,,0,Mailed Check,Yes,3,Yes,2025-04-08,Relocation
+SUB-20196,2025-01-10,CUST-1177,PLN-102,AGT-11,Month-To-Month,44,0.1,Electronic Check,No,3,No,,Active
+SUB-20197,2025-12-03,CUST-1275,PLN-105,AGT-12,Month-To-Month,44,0,Credit Card,No,1,No,,Active
+SUB-20198,2024-09-05,CUST-1339,PLN-104,AGT-05,Month-To-Month,33,0.05,Electronic Check,Yes,3,No,,Active
+SUB-20199,2025-01-23,CUST-1151,PLN-103,AGT-15,One Year,57,0.1,Credit Card,Yes,3,No,,Active
+SUB-20200,2025-05-19,CUST-1013,PLN-102,AGT-14,Month-To-Month,5,0.05,Electronic Check,No,3,Yes,2024-12-05,High Monthly Price
+SUB-20201,2025-06-26,CUST-1040,PLN-104,AGT-09,Month-To-Month,28,0.05,Corporate Card,No,1,Yes,2025-11-04,Relocation
+SUB-20202,2025-08-10,CUST-1117,PLN-104,AGT-03,Month-To-Month,21,0,Electronic Check,No,1,No,,Active
+SUB-20203,2025-01-23,CUST-1096,PLN-101,AGT-02,Two Year,51,0,ACH,No,0,No,,Active
+SUB-20204,2024-05-22,CUST-1248,PLN-104,AGT-15,Month-To-Month,25,0.15,ACH,No,0,No,,Active
+SUB-20205,2024-06-20,CUST-1001,PLN-106,AGT-12,Two Year,16,0,Credit Card,Yes,1,No,,Active
+SUB-20206,2025-07-25,CUST-1177,PLN-106,AGT-13,Month-To-Month,23,0.1,ACH,Yes,1,No,,Active
+SUB-20207,2025-08-07,CUST-1230,PLN-105,AGT-06,Month-To-Month,25,0.1,Credit Card,No,2,No,,Active
+SUB-20208,2024-04-22,CUST-1191,PLN-104,AGT-12,Month-To-Month,1,0.1,Credit Card,Yes,3,Yes,2024-12-10,Poor Support Experience
+SUB-20209,2024-06-09,CUST-1239,PLN-102,AGT-06,Month-To-Month,34,0.15,Mailed Check,Yes,4,No,,Active
+SUB-20210,2024-09-15,CUST-1242,PLN-103,AGT-11,One Year,51,0.15,Credit Card,Yes,0,No,,Active
+SUB-20211,2024-09-19,CUST-1325,PLN-102,AGT-01,Month-To-Month,23,0.05,Corporate Card,No,3,Yes,,Competitor Offer
+SUB-20212,2024-04-23,CUST-1226,PLN-106,AGT-10,Month-To-Month,53,0.1,Electronic Check,Yes,1,No,,Active
+SUB-20213,2024-12-05,CUST-1278,PLN-105,AGT-15,Two Year,38,0.1,Electronic Check,Yes,0,No,,Active
+SUB-20214,2025-07-27,CUST-1187,PLN-105,AGT-04,Month-To-Month,,0.05,Electronic Check,No,1,Yes,2025-07-31,Competitor Offer
+SUB-20215,2024-11-06,CUST-1186,PLN-104,AGT-09,Two Year,6,0,Electronic Check,Yes,2,Yes,2025-10-20,High Monthly Price
+SUB-20216,2024-04-16,CUST-1188,PLN-103,AGT-15,One Year,40,0.1,Corporate Card,Yes,2,No,,Active
+SUB-20217,2024-02-25,CUST-1001,PLN-101,AGT-02,One Year,11,0.1,ACH,Yes,1,No,,Active
+SUB-20218,2024-08-30,CUST-1247,PLN-104,AGT-06,Month-To-Month,56,0.1,Electronic Check,No,3,No,,Active
+SUB-20219,2024-10-03,CUST-1282,PLN-102,AGT-07,One Year,47,0,ACH,No,4,No,,Active
+SUB-20220,2024-11-25,CUST-1060,PLN-103,AGT-15,Month-To-Month,11,0.1,Mailed Check,No,2,No,,Active
+SUB-20221,2024-05-08,CUST-1048,PLN-101,AGT-01,Two Year,42,0.05,Electronic Check,No,0,No,,Active
+SUB-20222,2024-12-12,CUST-1064,PLN-104,AGT-04,Month-To-Month,5,0.05,Mailed Check,Yes,5,No,,Active
+SUB-20223,2024-11-02,CUST-1069,PLN-104,AGT-15,Month-To-Month,14,0.05,Electronic Check,Yes,2,No,,Active
+SUB-20224,2025-05-28,CUST-1111,PLN-106,AGT-15,Month-To-Month,4,0.15,Mailed Check,Yes,0,Yes,2024-09-05,Service Outages
+SUB-20225,2024-09-11,CUST-1310,PLN-104,AGT-08,Month-To-Month,17,0.1,Electronic Check,No,1,Yes,2025-10-03,Competitor Offer
+SUB-20226,2025-05-17,CUST-1098,PLN-102,AGT-13,Month-To-Month,26,0,Credit Card,No,3,Yes,2024-09-07,Competitor Offer
+SUB-20227,2024-12-14,CUST-1308,PLN-103,AGT-12,Two Year,12,0.1,Corporate Card,No,3,No,,Active
+SUB-20228,2024-12-24,CUST-1283,PLN-103,AGT-06,Month-To-Month,34,0.05,Electronic Check,No,2,No,,Active
+SUB-20229,2024-12-23,CUST-1064,PLN-101,AGT-09,Two Year,10,0.2,Credit Card,Yes,1,No,,Active
+SUB-20230,2025-12-22,CUST-1108,PLN-102,AGT-10,One Year,32,0,Electronic Check,No,2,No,,Active
+SUB-20231,2025-12-23,CUST-1343,PLN-103,AGT-07,Month-To-Month,18,0,Electronic Check,Yes,0,Yes,2024-10-05,Poor Support Experience
+SUB-20232,2024-03-08,CUST-1004,PLN-104,AGT-08,One Year,13,0.1,Credit Card,No,4,No,,Active
+SUB-20233,2025-11-24,CUST-1328,PLN-101,AGT-05,One Year,25,0.1,Electronic Check,No,2,No,,Active
+SUB-20234,2024-03-06,CUST-1338,PLN-104,AGT-03,Month-To-Month,16,0.1,Mailed Check,Yes,1,No,,Active
+SUB-20235,2025-07-16,CUST-1315,PLN-106,AGT-11,Month-To-Month,48,0.1,Credit Card,No,0,No,,Active
+SUB-20236,2024-10-05,CUST-1164,PLN-101,AGT-01,Two Year,36,0.1,Credit Card,Yes,2,No,,Active
+SUB-20237,2025-04-13,CUST-1038,PLN-104,AGT-01,Two Year,38,0.2,Credit Card,No,1,No,,Active
+SUB-20238,2025-06-14,CUST-1198,PLN-104,AGT-12,One Year,26,0.1,Corporate Card,No,1,No,,Active
+SUB-20239,2024-05-16,CUST-1110,PLN-105,AGT-01,Month-To-Month,58,0,Corporate Card,No,0,No,,Active
+SUB-20240,2025-10-06,CUST-1260,PLN-101,AGT-08,One Year,42,0,Mailed Check,No,2,No,,Active
+SUB-20241,2024-11-13,CUST-1114,PLN-102,AGT-05,One Year,47,0.25,Electronic Check,No,1,No,,Active
+SUB-20242,2024-07-03,CUST-1019,PLN-105,AGT-13,Month-To-Month,1,0,Credit Card,Yes,0,Yes,2024-02-24,High Monthly Price
+SUB-20243,2025-04-27,CUST-1215,PLN-102,AGT-12,Month-To-Month,40,0,Credit Card,No,2,No,,Active
+SUB-20244,2025-06-28,CUST-1218,PLN-103,AGT-12,Two Year,16,0,Mailed Check,Yes,2,No,,Active
+SUB-20245,2025-08-08,CUST-1141,PLN-105,AGT-13,Month-To-Month,20,0.05,ACH,No,3,No,,Active
+SUB-20246,2024-02-13,CUST-1305,PLN-105,AGT-02,Month-To-Month,55,0,Credit Card,No,2,No,,Active
+SUB-20247,2025-06-30,CUST-1053,PLN-101,AGT-09,Month-To-Month,6,0.05,Electronic Check,Yes,0,No,,Active
+SUB-20248,2025-12-16,CUST-1046,PLN-106,AGT-04,Two Year,56,0,Credit Card,Yes,0,No,,Active
+SUB-20249,2025-10-15,CUST-1174,PLN-103,AGT-11,Two Year,24,0,Electronic Check,Yes,0,Yes,2024-10-21,Competitor Offer
+SUB-20250,2024-03-28,CUST-1026,PLN-102,AGT-11,Month-To-Month,33,0,Electronic Check,No,0,Yes,2024-07-29,Relocation
+SUB-20251,2025-03-27,CUST-1003,PLN-103,AGT-07,Two Year,57,0.1,Electronic Check,Yes,1,No,,Active
+SUB-20252,2025-03-26,CUST-1104,PLN-105,AGT-10,Two Year,26,0.05,ACH,No,2,No,,Active
+SUB-20253,2025-05-01,CUST-1290,PLN-103,AGT-01,Two Year,42,0.05,ACH,No,1,No,,Active
+SUB-20254,2025-11-24,CUST-1174,PLN-101,AGT-01,Month-To-Month,49,0.15,Credit Card,No,2,Yes,2025-11-07,Relocation
+SUB-20255,2024-05-29,CUST-1101,PLN-104,AGT-01,Two Year,43,0.1,ACH,Yes,1,No,,Active
+SUB-20256,2024-11-26,CUST-1222,PLN-103,AGT-05,Month-To-Month,33,0,Corporate Card,No,3,No,,Active
+SUB-20257,2024-09-01,CUST-1159,PLN-101,AGT-15,Two Year,18,0,Credit Card,No,0,No,,Active
+SUB-20258,2025-04-26,CUST-1179,PLN-102,AGT-14,One Year,15,0,Credit Card,No,0,No,,Active
+SUB-20259,2025-04-09,CUST-1114,PLN-105,AGT-10,Month-To-Month,15,0.1,Electronic Check,No,2,Yes,2025-12-04,Competitor Offer
+SUB-20260,2025-01-06,CUST-1191,PLN-101,AGT-13,Two Year,6,0.1,ACH,No,1,Yes,2025-11-19,Poor Support Experience
+SUB-20261,2025-10-04,CUST-1036,PLN-103,AGT-10,One Year,11,0.1,Corporate Card,No,5,No,,Active
+SUB-20262,2024-06-16,CUST-1058,PLN-106,AGT-13,Month-To-Month,36,0,Electronic Check,Yes,0,No,,Active
+SUB-20263,2024-09-18,CUST-1105,PLN-102,AGT-13,Two Year,40,0,Electronic Check,Yes,0,No,,Active
+SUB-20264,2024-12-28,CUST-1095,PLN-102,AGT-06,Month-To-Month,7,0.2,Credit Card,Yes,0,No,,Active
+SUB-20265,2025-07-13,CUST-1111,PLN-105,AGT-13,Month-To-Month,51,0,ACH,Yes,0,No,,Active
+SUB-20266,2025-06-26,CUST-1061,PLN-104,AGT-11,Month-To-Month,47,0,Electronic Check,Yes,3,Yes,2025-12-12,Relocation
+SUB-20267,2025-07-30,CUST-1317,PLN-104,AGT-12,Two Year,28,0,Electronic Check,No,1,No,,Active
+SUB-20268,2025-10-11,CUST-1333,PLN-106,AGT-15,One Year,15,0,Credit Card,No,1,No,,Active
+SUB-20269,2024-04-28,CUST-1107,PLN-106,AGT-11,Month-To-Month,34,0,Electronic Check,Yes,5,Yes,2025-01-24,Competitor Offer
+SUB-20270,2024-04-05,CUST-1082,PLN-101,AGT-14,Two Year,38,0,ACH,Yes,1,No,,Active
+SUB-20271,2025-10-30,CUST-1152,PLN-101,AGT-14,Month-To-Month,18,0,ACH,No,1,Yes,2025-11-11,Service Outages
+SUB-20272,2025-05-12,CUST-1019,PLN-101,AGT-14,Month-To-Month,55,0.15,Credit Card,No,3,No,,Active
+SUB-20273,2024-12-10,CUST-1147,PLN-104,AGT-08,Two Year,1,0.2,Credit Card,No,4,No,,Active
+SUB-20274,2025-01-21,CUST-1274,PLN-106,AGT-02,Two Year,43,0,Electronic Check,No,0,No,,Active
+SUB-20275,2025-11-26,CUST-1167,PLN-102,AGT-11,Two Year,26,0.05,Corporate Card,Yes,1,No,,Active
+SUB-20276,2025-02-05,CUST-1221,PLN-103,AGT-05,Month-To-Month,15,0.05,ACH,Yes,3,No,,Active
+SUB-20277,2025-09-09,CUST-1016,PLN-103,AGT-05,Month-To-Month,32,0.05,Electronic Check,No,2,No,,Active
+SUB-20278,2025-10-31,CUST-1021,PLN-103,AGT-15,Two Year,47,0.1,ACH,Yes,4,Yes,2024-04-13,Poor Support Experience
+SUB-20279,2025-01-28,CUST-1291,PLN-104,AGT-12,Month-To-Month,41,0.15,Electronic Check,Yes,1,No,,Active
+SUB-20280,2024-06-01,CUST-1155,PLN-103,AGT-13,One Year,19,0.05,Electronic Check,Yes,2,No,,Active
+SUB-20281,2025-09-28,CUST-1271,PLN-102,AGT-12,Month-To-Month,28,0,ACH,Yes,0,No,,Active
+SUB-20282,2025-06-02,CUST-1294,PLN-102,AGT-11,Two Year,13,0.05,Mailed Check,Yes,6,Yes,2025-06-21,Competitor Offer
+SUB-20283,2024-11-25,CUST-1278,PLN-105,AGT-05,Month-To-Month,33,0,Mailed Check,No,3,No,,Active
+SUB-20284,2024-04-01,CUST-1101,PLN-106,AGT-13,Month-To-Month,29,0.05,Credit Card,No,1,No,,Active
+SUB-20285,2024-03-03,CUST-1049,PLN-103,AGT-04,Two Year,44,0.05,Electronic Check,No,2,No,,Active
+SUB-20286,2025-01-16,CUST-1112,PLN-102,AGT-07,Two Year,35,0.1,Electronic Check,No,0,No,,Active
+SUB-20287,2025-06-16,CUST-1077,PLN-104,AGT-02,One Year,12,0.1,ACH,No,1,No,,Active
+SUB-20288,2025-01-21,CUST-1049,PLN-103,AGT-05,Month-To-Month,52,0.05,ACH,No,2,No,,Active
+SUB-20289,2024-08-31,CUST-1261,PLN-102,AGT-04,Month-To-Month,8,0,Credit Card,No,0,No,,Active
+SUB-20290,2024-09-07,CUST-1037,PLN-104,AGT-01,One Year,50,0,ACH,Yes,3,No,,Active
+SUB-20291,2024-02-26,CUST-1257,PLN-105,AGT-08,One Year,60,0.1,ACH,Yes,6,No,,Active
+SUB-20292,2025-03-05,CUST-1028,PLN-104,AGT-09,One Year,28,0.05,Credit Card,Yes,2,No,,Active
+SUB-20293,2025-10-11,CUST-1079,PLN-103,AGT-13,Two Year,12,0.15,Credit Card,No,4,No,,Active
+SUB-20294,2025-03-17,CUST-1258,PLN-104,AGT-09,Month-To-Month,47,0,ACH,Yes,0,No,,Active
+SUB-20295,2025-11-20,CUST-1050,PLN-104,AGT-11,Two Year,15,0.15,Electronic Check,No,1,No,,Active
+SUB-20296,2024-05-11,CUST-1131,PLN-101,AGT-02,One Year,50,0.25,ACH,No,2,No,,Active
+SUB-20297,2025-06-14,CUST-1248,PLN-102,AGT-15,Month-To-Month,45,0.1,Electronic Check,Yes,0,No,,Active
+SUB-20298,2025-01-18,CUST-1061,PLN-105,AGT-04,Month-To-Month,3,0.05,Electronic Check,No,4,Yes,2024-11-15,Relocation
+SUB-20299,2024-11-19,CUST-1098,PLN-106,AGT-03,Month-To-Month,14,0,ACH,Yes,3,No,,Active
+SUB-20300,2024-04-22,CUST-1143,PLN-105,AGT-14,Two Year,8,0,Credit Card,No,1,No,,Active
+SUB-20301,2024-04-26,CUST-1030,PLN-104,AGT-08,Month-To-Month,19,0.1,ACH,No,3,No,,Active
+SUB-20302,2024-07-17,CUST-1039,PLN-102,AGT-11,Month-To-Month,13,0.05,Electronic Check,Yes,0,Yes,2024-02-07,Service Outages
+SUB-20303,2025-12-07,CUST-1090,PLN-106,AGT-05,Month-To-Month,24,0.15,Credit Card,No,1,No,,Active
+SUB-20304,2024-05-18,CUST-1049,PLN-104,AGT-04,Two Year,40,0,Credit Card,No,4,No,,Active
+SUB-20305,2025-07-02,CUST-1201,PLN-101,AGT-06,One Year,45,0,Electronic Check,Yes,2,Yes,2025-03-25,Relocation
+SUB-20306,2025-03-03,CUST-1252,PLN-103,AGT-11,Month-To-Month,45,0,Credit Card,No,2,No,,Active
+SUB-20307,2025-08-17,CUST-1118,PLN-104,AGT-05,Month-To-Month,30,0.1,ACH,Yes,2,No,,Active
+SUB-20308,2024-08-15,CUST-1274,PLN-103,AGT-07,One Year,31,0,Electronic Check,No,1,Yes,2025-03-15,Competitor Offer
+SUB-20309,2025-06-24,CUST-1226,PLN-103,AGT-13,Month-To-Month,14,0.15,Credit Card,No,0,No,,Active
+SUB-20310,2025-10-16,CUST-1278,PLN-102,AGT-15,Month-To-Month,20,0.05,Electronic Check,No,2,Yes,2025-07-17,Relocation
+SUB-20311,2024-09-17,CUST-1160,PLN-105,AGT-15,One Year,35,0.15,ACH,Yes,1,No,,Active
+SUB-20312,2025-08-23,CUST-1190,PLN-102,AGT-12,Month-To-Month,14,0,Electronic Check,No,1,Yes,2025-09-14,Service Outages
+SUB-20313,2024-05-17,CUST-1209,PLN-106,AGT-14,Two Year,41,0,Electronic Check,Yes,3,Yes,2025-01-23,Service Outages
+SUB-20314,2025-08-21,CUST-1329,PLN-106,AGT-04,Month-To-Month,57,0.15,Electronic Check,No,1,No,,Active
+SUB-20315,2024-06-18,CUST-1068,PLN-101,AGT-09,Month-To-Month,48,0,ACH,No,2,No,,Active
+SUB-20316,2025-01-09,CUST-1332,PLN-101,AGT-05,Month-To-Month,37,0.1,Credit Card,Yes,1,No,,Active
+SUB-20317,2025-12-09,CUST-1296,PLN-101,AGT-02,Two Year,9,0.05,ACH,No,4,Yes,2025-03-12,Poor Support Experience
+SUB-20318,2024-01-20,CUST-1032,PLN-105,AGT-01,Month-To-Month,37,0,Electronic Check,Yes,0,Yes,2025-06-02,Poor Support Experience
+SUB-20319,2024-02-03,CUST-1234,PLN-105,AGT-08,One Year,14,0,Credit Card,No,2,No,,Active
+SUB-20320,2024-03-21,CUST-1183,PLN-102,AGT-14,Month-To-Month,10,0,Credit Card,No,0,No,,Active
+SUB-20321,2025-04-09,CUST-1144,PLN-104,AGT-12,Month-To-Month,42,0,Electronic Check,No,2,Yes,2025-05-21,High Monthly Price
+SUB-20322,2024-03-04,CUST-1275,PLN-101,AGT-06,Two Year,48,0,Credit Card,Yes,1,No,,Active
+SUB-20323,2024-06-23,CUST-1215,PLN-102,AGT-02,Month-To-Month,47,0,ACH,Yes,2,No,,Active
+SUB-20324,2025-06-27,CUST-1176,PLN-106,AGT-07,Two Year,1,0,Electronic Check,No,1,No,,Active
+SUB-20325,2024-12-23,CUST-1174,PLN-102,AGT-03,Month-To-Month,10,0.05,Credit Card,Yes,2,No,,Active
+SUB-20326,2024-05-01,CUST-1041,PLN-102,AGT-15,One Year,15,0.15,Electronic Check,No,0,No,,Active
+SUB-20327,2024-01-17,CUST-1253,PLN-105,AGT-02,Month-To-Month,56,0.15,Corporate Card,Yes,2,No,,Active
+SUB-20328,2024-04-08,CUST-1043,PLN-103,AGT-05,One Year,33,0.2,Mailed Check,Yes,0,No,,Active
+SUB-20329,2025-09-25,CUST-1165,PLN-102,AGT-03,Month-To-Month,30,0.1,ACH,No,1,No,,Active
+SUB-20330,2024-06-15,CUST-1297,PLN-103,AGT-06,One Year,34,0,Electronic Check,Yes,1,No,,Active
+SUB-20331,2025-07-03,CUST-1325,PLN-106,AGT-14,Month-To-Month,24,0.1,ACH,Yes,1,No,,Active
+SUB-20332,2024-10-09,CUST-1180,PLN-102,AGT-10,Month-To-Month,17,0.25,Credit Card,No,0,No,,Active
+SUB-20333,2024-02-12,CUST-1299,PLN-104,AGT-04,Month-To-Month,17,0.2,Corporate Card,Yes,3,Yes,2024-03-11,Poor Support Experience
+SUB-20334,2025-08-17,CUST-1048,PLN-104,AGT-07,One Year,30,0,ACH,No,2,Yes,2024-10-19,Competitor Offer
+SUB-20335,2024-03-07,CUST-1069,PLN-104,AGT-10,Month-To-Month,15,0,Mailed Check,No,2,No,,Active
+SUB-20336,2024-12-24,CUST-1147,PLN-101,AGT-04,Month-To-Month,1,0,Mailed Check,No,4,Yes,2025-03-02,Relocation
+SUB-20337,2025-09-21,CUST-1129,PLN-102,AGT-12,Month-To-Month,43,0,Mailed Check,Yes,1,No,,Active
+SUB-20338,2025-07-12,CUST-1137,PLN-103,AGT-04,One Year,,0,ACH,Yes,4,No,,Active
+SUB-20339,2024-05-28,CUST-1088,PLN-102,AGT-09,Two Year,8,0,Credit Card,No,2,No,,Active
+SUB-20340,2024-07-16,CUST-1011,PLN-101,AGT-13,Month-To-Month,2,0,Mailed Check,No,1,No,,Active
+SUB-20341,2025-03-27,CUST-1191,PLN-106,AGT-09,Two Year,,0.05,Credit Card,No,2,No,,Active
+SUB-20342,2024-06-04,CUST-1026,PLN-104,AGT-05,One Year,2,0,Credit Card,Yes,2,Yes,2024-07-10,High Monthly Price
+SUB-20343,2024-09-21,CUST-1254,PLN-105,AGT-09,One Year,31,0.15,Mailed Check,No,1,No,,Active
+SUB-20344,2025-08-24,CUST-1132,PLN-101,AGT-13,Two Year,57,0,Credit Card,No,3,No,,Active
+SUB-20345,2024-09-16,CUST-1224,PLN-106,AGT-12,Month-To-Month,40,0.15,Electronic Check,No,2,No,,Active
+SUB-20346,2025-05-22,CUST-1267,PLN-101,AGT-12,Month-To-Month,55,0.05,Credit Card,Yes,1,No,,Active
+SUB-20347,2024-10-12,CUST-1295,PLN-106,AGT-06,Month-To-Month,50,0.15,Credit Card,No,3,Yes,2025-08-03,Relocation
+SUB-20348,2025-02-09,CUST-1253,PLN-102,AGT-07,Month-To-Month,6,0,Electronic Check,No,3,No,,Active
+SUB-20349,2025-02-01,CUST-1340,PLN-106,AGT-05,Two Year,2,0.2,Credit Card,No,1,No,,Active
+SUB-20350,2025-03-03,CUST-1312,PLN-104,AGT-13,Month-To-Month,51,0,Mailed Check,No,0,No,,Active
+SUB-20351,2024-11-19,CUST-1089,PLN-103,AGT-09,Month-To-Month,27,0,ACH,Yes,0,No,,Active
+SUB-20352,2024-07-05,CUST-1309,PLN-104,AGT-15,Two Year,17,0.05,ACH,No,1,No,,Active
+SUB-20353,2025-06-26,CUST-1232,PLN-103,AGT-04,One Year,30,0,Electronic Check,No,4,No,,Active
+SUB-20354,2025-07-26,CUST-1194,PLN-105,AGT-08,Month-To-Month,56,0,Credit Card,No,2,Yes,2024-04-13,Poor Support Experience
+SUB-20355,2025-09-08,CUST-1233,PLN-103,AGT-05,Two Year,55,0.05,Corporate Card,No,1,No,,Active
+SUB-20356,2024-05-25,CUST-1087,PLN-105,AGT-08,One Year,52,0.05,Electronic Check,No,0,No,,Active
+SUB-20357,2025-03-18,CUST-1092,PLN-104,AGT-04,Two Year,12,0.1,Credit Card,No,0,No,,Active
+SUB-20358,2025-02-04,CUST-1087,PLN-101,AGT-13,One Year,45,0,Mailed Check,No,2,No,,Active
+SUB-20359,2024-05-13,CUST-1320,PLN-106,AGT-05,Two Year,29,0,Credit Card,No,3,Yes,2024-11-15,Service Outages
+SUB-20360,2025-02-18,CUST-1016,PLN-104,AGT-01,Month-To-Month,27,0,ACH,No,5,No,,Active
+SUB-20361,2024-02-08,CUST-1213,PLN-106,AGT-10,Month-To-Month,3,0.15,Electronic Check,Yes,3,No,,Active
+SUB-20362,2024-12-25,CUST-1325,PLN-105,AGT-07,One Year,3,0.2,Electronic Check,No,1,No,,Active
+SUB-20363,2024-12-26,CUST-1261,PLN-103,AGT-14,Month-To-Month,54,0.1,Corporate Card,Yes,1,No,,Active
+SUB-20364,2024-10-22,CUST-1104,PLN-103,AGT-12,One Year,13,0,Corporate Card,Yes,1,No,,Active
+SUB-20365,2025-11-05,CUST-1159,PLN-101,AGT-15,Two Year,22,0,Electronic Check,Yes,2,No,,Active
+SUB-20366,2025-06-23,CUST-1209,PLN-105,AGT-09,One Year,10,0,ACH,Yes,0,No,,Active
+SUB-20367,2025-06-20,CUST-1113,PLN-103,AGT-13,Two Year,6,0.05,Credit Card,Yes,3,No,,Active
+SUB-20368,2025-04-17,CUST-1200,PLN-104,AGT-11,Month-To-Month,55,0.15,ACH,No,1,No,,Active
+SUB-20369,2024-03-22,CUST-1282,PLN-104,AGT-01,One Year,57,0.05,Electronic Check,No,4,No,,Active
+SUB-20370,2024-07-04,CUST-1031,PLN-101,AGT-15,Month-To-Month,41,0.1,Electronic Check,Yes,1,Yes,2025-06-25,High Monthly Price
+SUB-20371,2024-03-27,CUST-1026,PLN-103,AGT-11,Month-To-Month,20,0,Mailed Check,No,0,No,,Active
+SUB-20372,2025-08-22,CUST-1207,PLN-103,AGT-09,Month-To-Month,30,0,Electronic Check,No,0,No,,Active
+SUB-20373,2025-04-05,CUST-1033,PLN-106,AGT-14,One Year,16,0.05,ACH,No,1,No,,Active
+SUB-20374,2025-12-07,CUST-1222,PLN-101,AGT-09,Month-To-Month,16,0.1,Mailed Check,No,1,Yes,2024-09-10,Competitor Offer
+SUB-20375,2025-12-16,CUST-1314,PLN-101,AGT-14,Month-To-Month,6,0.05,Credit Card,No,2,Yes,2024-10-14,Relocation
+SUB-20376,2025-06-22,CUST-1039,PLN-101,AGT-03,Month-To-Month,22,0.05,Mailed Check,Yes,6,No,,Active
+SUB-20377,2024-09-09,CUST-1126,PLN-102,AGT-06,Month-To-Month,39,0.15,Credit Card,Yes,2,No,,Active
+SUB-20378,2024-10-08,CUST-1175,PLN-101,AGT-02,Month-To-Month,30,0.05,Electronic Check,Yes,1,No,,Active
+SUB-20379,2024-12-18,CUST-1222,PLN-102,AGT-13,Two Year,31,0,Electronic Check,Yes,0,No,,Active
+SUB-20380,2025-01-20,CUST-1146,PLN-103,AGT-10,Two Year,7,0,ACH,No,1,No,,Active
+SUB-20381,2025-02-22,CUST-1284,PLN-103,AGT-03,Month-To-Month,27,0,ACH,No,1,Yes,2024-04-22,Poor Support Experience
+SUB-20382,2024-07-25,CUST-1135,PLN-106,AGT-08,One Year,59,0.05,Corporate Card,No,2,Yes,2024-07-13,Competitor Offer
+SUB-20383,2024-06-25,CUST-1179,PLN-105,AGT-14,One Year,11,0.1,Electronic Check,Yes,1,No,,Active
+SUB-20384,2024-02-19,CUST-1134,PLN-101,AGT-13,Month-To-Month,12,0.05,Electronic Check,No,1,Yes,2025-08-04,Relocation
+SUB-20385,2024-03-14,CUST-1263,PLN-105,AGT-02,Month-To-Month,56,0,Electronic Check,No,2,No,,Active
+SUB-20386,2024-08-14,CUST-1128,PLN-106,AGT-12,Month-To-Month,59,0.2,Electronic Check,No,3,Yes,2024-03-17,Competitor Offer
+SUB-20387,2024-11-21,CUST-1189,PLN-105,AGT-08,Month-To-Month,51,0,Credit Card,Yes,3,No,,Active
+SUB-20388,2024-01-25,CUST-1228,PLN-102,AGT-02,Month-To-Month,41,0,Electronic Check,Yes,1,No,,Active
+SUB-20389,2024-05-11,CUST-1298,PLN-104,AGT-02,Two Year,45,0,ACH,No,0,No,,Active
+SUB-20390,2024-10-10,CUST-1224,PLN-102,AGT-01,Month-To-Month,3,0,Credit Card,No,3,No,,Active
+SUB-20391,2024-01-25,CUST-1028,PLN-103,AGT-03,Month-To-Month,58,0.05,Corporate Card,Yes,2,No,,Active
+SUB-20392,2025-04-17,CUST-1005,PLN-106,AGT-14,Month-To-Month,11,0.25,ACH,Yes,1,No,,Active
+SUB-20393,2025-06-06,CUST-1298,PLN-101,AGT-11,Two Year,16,0.15,Electronic Check,Yes,3,No,,Active
+SUB-20394,2024-06-21,CUST-1203,PLN-102,AGT-14,One Year,54,0.1,Electronic Check,Yes,1,No,,Active
+SUB-20395,2025-04-09,CUST-1040,PLN-105,AGT-11,Month-To-Month,46,0,ACH,No,2,No,,Active
+SUB-20396,2024-01-26,CUST-1299,PLN-101,AGT-10,Month-To-Month,50,0.1,Electronic Check,No,2,No,,Active
+SUB-20397,2024-08-28,CUST-1012,PLN-103,AGT-07,Two Year,10,0.1,Electronic Check,No,4,No,,Active
+SUB-20398,2025-06-10,CUST-1248,PLN-106,AGT-04,Month-To-Month,3,0,Corporate Card,No,5,No,,Active
+SUB-20399,2024-06-29,CUST-1283,PLN-103,AGT-12,One Year,53,0,Credit Card,Yes,3,No,,Active
+SUB-20400,2025-10-21,CUST-1197,PLN-104,AGT-11,Month-To-Month,36,0,Electronic Check,No,2,Yes,2024-12-20,Competitor Offer
+SUB-20401,2024-12-21,CUST-1258,PLN-101,AGT-01,One Year,53,0.1,Mailed Check,No,1,Yes,,Relocation
+SUB-20402,2024-06-30,CUST-1045,PLN-103,AGT-13,Month-To-Month,58,0,Electronic Check,Yes,1,No,,Active
+SUB-20403,2024-10-03,CUST-1198,PLN-102,AGT-05,Month-To-Month,37,0.05,Credit Card,No,2,No,,Active
+SUB-20404,2025-07-12,CUST-1015,PLN-105,AGT-04,Two Year,7,0.1,ACH,No,4,No,,Active
+SUB-20405,2024-07-19,CUST-1010,PLN-103,AGT-15,Two Year,43,0,Electronic Check,Yes,1,No,,Active
+SUB-20406,2024-01-05,CUST-1182,PLN-101,AGT-01,Month-To-Month,21,0.15,Electronic Check,No,2,No,,Active
+SUB-20407,2024-11-10,CUST-1345,PLN-104,AGT-12,Month-To-Month,45,0,Credit Card,No,2,Yes,2024-03-26,Service Outages
+SUB-20408,2025-02-01,CUST-1323,PLN-103,AGT-14,One Year,19,0,ACH,No,1,No,,Active
+SUB-20409,2024-01-30,CUST-1280,PLN-105,AGT-01,Month-To-Month,59,0.1,Corporate Card,Yes,3,No,,Active
+SUB-20410,2024-01-08,CUST-1174,PLN-102,AGT-09,Month-To-Month,21,0.05,Corporate Card,No,3,No,,Active
+SUB-20411,2025-02-28,CUST-1282,PLN-105,AGT-03,Month-To-Month,21,0.15,Electronic Check,No,2,No,,Active
+SUB-20412,2025-02-01,CUST-1008,PLN-103,AGT-07,One Year,46,0,Electronic Check,Yes,1,No,,Active
+SUB-20413,2024-05-08,CUST-1017,PLN-102,AGT-03,One Year,23,0.15,Credit Card,Yes,2,No,,Active
+SUB-20414,2024-03-18,CUST-1331,PLN-102,AGT-14,Month-To-Month,21,0.15,ACH,No,1,No,,Active
+SUB-20415,2024-01-04,CUST-1162,PLN-101,AGT-06,Month-To-Month,19,0,ACH,No,2,No,,Active
+SUB-20416,2025-09-29,CUST-1284,PLN-106,AGT-01,Month-To-Month,21,0,ACH,No,3,No,,Active
+SUB-20417,2024-10-07,CUST-1308,PLN-103,AGT-05,Month-To-Month,44,0.05,Credit Card,Yes,6,No,,Active
+SUB-20418,2025-06-07,CUST-1168,PLN-103,AGT-09,Month-To-Month,21,0.2,Credit Card,Yes,4,Yes,2024-01-25,Poor Support Experience
+SUB-20419,2025-09-11,CUST-1261,PLN-104,AGT-13,One Year,24,0.05,ACH,No,1,No,,Active
+SUB-20420,2024-04-19,CUST-1259,PLN-104,AGT-09,Month-To-Month,3,0,Mailed Check,No,0,No,,Active
+SUB-20421,2024-05-11,CUST-1217,PLN-102,AGT-10,One Year,33,0.1,Corporate Card,No,1,No,,Active
+SUB-20422,2025-12-13,CUST-1303,PLN-106,AGT-01,Two Year,3,0.05,Electronic Check,Yes,0,No,,Active
+SUB-20423,2025-05-25,CUST-1047,PLN-105,AGT-09,Month-To-Month,12,0,Credit Card,No,3,No,,Active
+SUB-20424,2025-06-15,CUST-1247,PLN-102,AGT-01,Two Year,8,0.15,Credit Card,No,2,No,,Active
+SUB-20425,2025-10-01,CUST-1026,PLN-104,AGT-08,Two Year,42,0.15,Electronic Check,No,0,No,,Active
+SUB-20426,2025-01-16,CUST-1040,PLN-101,AGT-13,One Year,60,0.05,Electronic Check,Yes,0,No,,Active
+SUB-20427,2025-04-08,CUST-1202,PLN-101,AGT-12,Two Year,37,0.05,Electronic Check,No,1,No,,Active
+SUB-20428,2024-07-12,CUST-1054,PLN-103,AGT-06,One Year,21,0.05,Credit Card,Yes,2,No,,Active
+SUB-20429,2025-07-13,CUST-1174,PLN-103,AGT-13,Month-To-Month,27,0.15,Electronic Check,Yes,5,No,,Active
+SUB-20430,2024-09-15,CUST-1130,PLN-105,AGT-01,One Year,47,0.15,Electronic Check,No,4,No,,Active
+SUB-20431,2025-12-20,CUST-1257,PLN-103,AGT-07,Two Year,36,0.2,Mailed Check,Yes,1,No,,Active
+SUB-20432,2024-12-28,CUST-1171,PLN-101,AGT-03,Month-To-Month,48,0,Mailed Check,No,2,No,,Active
+SUB-20433,2024-07-24,CUST-1331,PLN-101,AGT-02,Two Year,7,0,Electronic Check,Yes,0,No,,Active
+SUB-20434,2025-07-24,CUST-1283,PLN-102,AGT-12,Month-To-Month,50,0,Electronic Check,Yes,2,No,,Active
+SUB-20435,2024-09-15,CUST-1020,PLN-101,AGT-09,Month-To-Month,52,0.1,Electronic Check,Yes,2,Yes,2025-06-09,High Monthly Price
+SUB-20436,2025-11-21,CUST-1148,PLN-106,AGT-12,Month-To-Month,34,0,Electronic Check,No,2,Yes,2024-09-04,Service Outages
+SUB-20437,2024-04-08,CUST-1280,PLN-101,AGT-01,Two Year,8,0.05,Electronic Check,Yes,0,No,,Active
+SUB-20438,2024-11-17,CUST-1151,PLN-102,AGT-09,One Year,53,0.15,Electronic Check,No,1,No,,Active
+SUB-20439,2024-05-13,CUST-1280,PLN-104,AGT-10,Month-To-Month,29,0,Electronic Check,No,3,No,,Active
+SUB-20440,2024-01-23,CUST-1332,PLN-101,AGT-12,Month-To-Month,39,0.2,Credit Card,No,0,No,,Active
+SUB-20441,2024-05-12,CUST-1208,PLN-101,AGT-04,Two Year,7,0.1,Electronic Check,No,0,No,,Active
+SUB-20442,2024-01-04,CUST-1330,PLN-101,AGT-12,Two Year,19,0.05,Corporate Card,No,0,No,,Active
+SUB-20443,2025-11-02,CUST-1202,PLN-101,AGT-07,Month-To-Month,58,0.05,Electronic Check,No,1,No,,Active
+SUB-20444,2025-02-12,CUST-1277,PLN-104,AGT-02,Two Year,27,0.1,Credit Card,Yes,2,No,,Active
+SUB-20445,2025-01-14,CUST-1097,PLN-101,AGT-14,Month-To-Month,52,0.05,Electronic Check,No,3,No,,Active
+SUB-20446,2024-02-28,CUST-1261,PLN-106,AGT-05,Month-To-Month,43,0,ACH,No,3,Yes,2024-06-08,Competitor Offer
+SUB-20447,2024-08-10,CUST-1021,PLN-102,AGT-01,Month-To-Month,35,0,Electronic Check,Yes,0,No,,Active
+SUB-20448,2025-06-29,CUST-1142,PLN-105,AGT-08,Month-To-Month,56,0.05,Corporate Card,No,1,Yes,2025-04-19,Relocation
+SUB-20449,2024-09-12,CUST-1037,PLN-106,AGT-11,Month-To-Month,44,0.1,Credit Card,Yes,0,No,,Active
+SUB-20450,2024-01-05,CUST-1161,PLN-102,AGT-03,One Year,22,0,ACH,Yes,5,No,,Active
+SUB-20451,2024-06-23,CUST-1113,PLN-103,AGT-06,Month-To-Month,43,0.05,ACH,No,1,Yes,2025-07-22,High Monthly Price
+SUB-20452,2024-11-12,CUST-1172,PLN-101,AGT-02,Month-To-Month,6,0.15,ACH,No,2,No,,Active
+SUB-20453,2024-03-02,CUST-1020,PLN-105,AGT-11,Month-To-Month,27,0.1,ACH,Yes,0,No,,Active
+SUB-20454,2025-07-25,CUST-1231,PLN-106,AGT-07,One Year,15,0,Credit Card,Yes,0,No,,Active
+SUB-20455,2024-01-17,CUST-1108,PLN-105,AGT-07,Month-To-Month,56,0.15,Credit Card,Yes,1,No,,Active
+SUB-20456,2025-06-29,CUST-1168,PLN-104,AGT-15,Month-To-Month,46,0.1,ACH,No,1,No,,Active
+SUB-20457,2024-05-13,CUST-1033,PLN-103,AGT-02,Month-To-Month,51,0.05,Electronic Check,No,2,No,,Active
+SUB-20458,2025-11-28,CUST-1016,PLN-103,AGT-03,One Year,27,0.15,Electronic Check,Yes,0,No,,Active
+SUB-20459,2024-07-27,CUST-1153,PLN-102,AGT-14,Month-To-Month,54,0.05,Credit Card,Yes,0,No,,Active
+SUB-20460,2024-08-20,CUST-1213,PLN-104,AGT-11,One Year,13,0,Electronic Check,Yes,2,No,,Active
+SUB-20461,2024-05-16,CUST-1049,PLN-103,AGT-09,Month-To-Month,17,0,Electronic Check,No,5,Yes,2025-02-22,Relocation
+SUB-20462,2024-03-23,CUST-1350,PLN-102,AGT-02,Month-To-Month,38,0,Corporate Card,No,1,No,,Active
+SUB-20463,2024-05-25,CUST-1107,PLN-102,AGT-02,Month-To-Month,30,0,Electronic Check,Yes,1,Yes,2024-02-04,Service Outages
+SUB-20464,2025-08-26,CUST-1191,PLN-101,AGT-07,Two Year,36,0,Corporate Card,No,0,No,,Active
+SUB-20465,2025-07-25,CUST-1126,PLN-104,AGT-07,One Year,21,0,ACH,No,2,No,,Active
+SUB-20466,2025-02-16,CUST-1194,PLN-105,AGT-15,Month-To-Month,56,0,ACH,No,0,No,,Active
+SUB-20467,2025-01-09,CUST-1329,PLN-103,AGT-03,One Year,37,0.2,Credit Card,No,0,No,,Active
+SUB-20468,2024-10-07,CUST-1287,PLN-104,AGT-09,Month-To-Month,55,0,Electronic Check,No,2,No,,Active
+SUB-20469,2024-02-22,CUST-1179,PLN-102,AGT-10,One Year,46,0,Credit Card,No,1,No,,Active
+SUB-20470,2025-05-10,CUST-1346,PLN-103,AGT-06,Two Year,18,0,Electronic Check,Yes,0,No,,Active
+SUB-20471,2025-10-06,CUST-1180,PLN-105,AGT-07,Two Year,25,0.05,Mailed Check,Yes,3,No,,Active
+SUB-20472,2025-05-19,CUST-1140,PLN-105,AGT-15,One Year,15,0,Electronic Check,No,1,No,,Active
+SUB-20473,2025-12-21,CUST-1105,PLN-105,AGT-14,Month-To-Month,36,0.1,ACH,No,1,No,,Active
+SUB-20474,2024-01-29,CUST-1071,PLN-106,AGT-03,Month-To-Month,56,0,Electronic Check,No,1,Yes,2024-02-26,Competitor Offer
+SUB-20475,2025-04-17,CUST-1232,PLN-101,AGT-06,Month-To-Month,42,0,Corporate Card,No,2,No,,Active
+SUB-20476,2024-09-18,CUST-1055,PLN-102,AGT-13,Month-To-Month,59,0.25,Electronic Check,No,2,No,,Active
+SUB-20477,2024-03-09,CUST-1129,PLN-102,AGT-04,Month-To-Month,2,0,ACH,No,2,Yes,2024-11-24,Poor Support Experience
+SUB-20478,2025-10-25,CUST-1321,PLN-103,AGT-10,Month-To-Month,51,0,Electronic Check,No,2,No,,Active
+SUB-20479,2024-06-28,CUST-1325,PLN-104,AGT-02,Month-To-Month,48,0.25,Mailed Check,Yes,2,No,,Active
+SUB-20480,2025-03-27,CUST-1192,PLN-103,AGT-06,Month-To-Month,48,0,Credit Card,Yes,0,Yes,2025-10-23,Poor Support Experience
+SUB-20481,2025-06-19,CUST-1104,PLN-105,AGT-09,Two Year,48,0.15,Credit Card,No,0,No,,Active
+SUB-20482,2024-03-19,CUST-1344,PLN-102,AGT-15,Two Year,57,0.25,Electronic Check,Yes,1,No,,Active
+SUB-20483,2025-03-29,CUST-1192,PLN-102,AGT-12,Two Year,2,0.15,ACH,No,1,No,,Active
+SUB-20484,2024-03-23,CUST-1189,PLN-103,AGT-09,Two Year,11,0.15,ACH,No,0,No,,Active
+SUB-20485,2025-08-15,CUST-1313,PLN-106,AGT-10,Two Year,15,0.15,ACH,Yes,1,No,,Active
+SUB-20486,2025-10-13,CUST-1271,PLN-104,AGT-03,Two Year,6,0.15,Credit Card,Yes,3,No,,Active
+SUB-20487,2024-07-16,CUST-1033,PLN-103,AGT-10,Month-To-Month,54,0,Electronic Check,Yes,4,Yes,2025-05-30,High Monthly Price
+SUB-20488,2024-05-25,CUST-1076,PLN-105,AGT-06,Month-To-Month,60,0.05,Electronic Check,No,2,Yes,,Service Outages
+SUB-20489,2024-12-16,CUST-1294,PLN-105,AGT-10,One Year,53,0,Mailed Check,No,0,No,,Active
+SUB-20490,2025-02-26,CUST-1194,PLN-104,AGT-10,Month-To-Month,56,0,Credit Card,No,3,No,,Active
+SUB-20491,2025-05-27,CUST-1274,PLN-103,AGT-03,One Year,59,0.05,Corporate Card,No,2,No,,Active
+SUB-20492,2024-12-01,CUST-1015,PLN-101,AGT-02,Month-To-Month,30,0,Credit Card,No,2,No,,Active
+SUB-20493,2025-09-16,CUST-1097,PLN-105,AGT-09,Month-To-Month,58,0,Corporate Card,Yes,0,No,,Active
+SUB-20494,2024-09-10,CUST-1028,PLN-103,AGT-02,Month-To-Month,45,0.05,ACH,Yes,2,No,,Active
+SUB-20495,2024-10-27,CUST-1209,PLN-103,AGT-08,Two Year,53,0.25,Electronic Check,Yes,0,No,,Active
+SUB-20496,2025-02-26,CUST-1275,PLN-104,AGT-03,One Year,32,0,Electronic Check,No,0,No,,Active
+SUB-20497,2024-01-21,CUST-1103,PLN-102,AGT-01,Two Year,55,0.15,Mailed Check,No,1,No,,Active
+SUB-20498,2024-03-08,CUST-1209,PLN-101,AGT-14,One Year,12,0.05,Corporate Card,No,3,No,,Active
+SUB-20499,2025-12-01,CUST-1200,PLN-101,AGT-05,Two Year,31,0.15,ACH,Yes,2,No,,Active
+SUB-20500,2024-12-27,CUST-1094,PLN-101,AGT-08,Month-To-Month,37,0.05,Corporate Card,Yes,0,No,,Active
+SUB-20501,2024-08-12,CUST-1298,PLN-106,AGT-11,Month-To-Month,45,0.1,Corporate Card,No,2,No,,Active
+SUB-20502,2025-09-09,CUST-1339,PLN-105,AGT-12,Two Year,16,0.15,Credit Card,No,0,No,,Active
+SUB-20503,2025-08-16,CUST-1077,PLN-102,AGT-01,Two Year,12,0.15,ACH,Yes,0,No,,Active
+SUB-20504,2024-09-04,CUST-1105,PLN-105,AGT-04,One Year,42,0.1,Electronic Check,Yes,1,No,,Active
+SUB-20505,2025-11-04,CUST-1004,PLN-102,AGT-09,Month-To-Month,15,0.25,Mailed Check,Yes,1,No,,Active
+SUB-20506,2025-01-15,CUST-1084,PLN-106,AGT-02,One Year,27,0,ACH,No,4,No,,Active
+SUB-20507,2024-01-24,CUST-1008,PLN-105,AGT-04,Two Year,32,0,Electronic Check,Yes,2,Yes,2024-07-26,Poor Support Experience
+SUB-20508,2025-02-07,CUST-1277,PLN-102,AGT-11,Month-To-Month,7,0,Electronic Check,No,2,Yes,2025-06-13,High Monthly Price
+SUB-20509,2025-07-27,CUST-1278,PLN-106,AGT-09,Month-To-Month,16,0,Electronic Check,Yes,4,Yes,2025-09-20,Relocation
+SUB-20510,2024-11-12,CUST-1214,PLN-104,AGT-03,Month-To-Month,23,0.2,ACH,Yes,0,No,,Active
+SUB-20511,2024-09-15,CUST-1302,PLN-104,AGT-10,One Year,9,0.2,Electronic Check,No,1,No,,Active
+SUB-20512,2024-02-15,CUST-1152,PLN-102,AGT-11,Month-To-Month,23,0,Electronic Check,Yes,1,Yes,2024-02-29,Poor Support Experience
+SUB-20513,2025-01-27,CUST-1318,PLN-103,AGT-05,Month-To-Month,21,0,ACH,No,1,Yes,2025-07-17,Poor Support Experience
+SUB-20514,2025-09-21,CUST-1051,PLN-101,AGT-14,One Year,46,0,Credit Card,No,0,No,,Active
+SUB-20515,2024-07-14,CUST-1019,PLN-105,AGT-10,One Year,47,0.15,Electronic Check,Yes,3,No,,Active
+SUB-20516,2024-03-21,CUST-1167,PLN-102,AGT-10,One Year,22,0,Electronic Check,No,1,Yes,2024-02-17,Relocation
+SUB-20517,2025-10-29,CUST-1344,PLN-102,AGT-10,One Year,35,0.1,Corporate Card,No,2,No,,Active
+SUB-20518,2024-07-05,CUST-1099,PLN-103,AGT-13,One Year,28,0.1,Credit Card,Yes,2,No,,Active
+SUB-20519,2024-09-05,CUST-1193,PLN-106,AGT-01,One Year,3,0,Electronic Check,No,3,No,,Active
+SUB-20520,2024-01-01,CUST-1073,PLN-102,AGT-04,Month-To-Month,39,0,Credit Card,No,0,No,,Active
+SUB-20521,2025-08-26,CUST-1246,PLN-101,AGT-05,One Year,36,0.1,Mailed Check,Yes,1,No,,Active
+SUB-20522,2025-10-07,CUST-1196,PLN-102,AGT-06,One Year,43,0,Credit Card,Yes,2,No,,Active
+SUB-20523,2024-06-21,CUST-1181,PLN-105,AGT-08,Two Year,14,0.25,Electronic Check,Yes,1,No,,Active
+SUB-20524,2024-08-26,CUST-1235,PLN-105,AGT-09,Month-To-Month,43,0.1,Credit Card,Yes,2,No,,Active
+SUB-20525,2024-02-20,CUST-1324,PLN-101,AGT-07,One Year,41,0,Credit Card,Yes,1,No,,Active
+SUB-20526,2024-05-29,CUST-1020,PLN-105,AGT-08,Two Year,12,0,Corporate Card,No,0,No,,Active
+SUB-20527,2024-07-19,CUST-1252,PLN-101,AGT-08,Month-To-Month,6,0,Electronic Check,Yes,1,Yes,2025-02-09,High Monthly Price
+SUB-20528,2025-01-28,CUST-1114,PLN-102,AGT-01,Month-To-Month,39,0,ACH,Yes,2,No,,Active
+SUB-20529,2024-06-17,CUST-1127,PLN-105,AGT-02,Month-To-Month,27,0,Corporate Card,No,1,No,,Active
+SUB-20530,2024-02-15,CUST-1155,PLN-103,AGT-09,One Year,59,0,ACH,Yes,1,No,,Active
+SUB-20531,2025-06-09,CUST-1207,PLN-103,AGT-14,Two Year,19,0,Credit Card,Yes,1,No,,Active
+SUB-20532,2025-07-09,CUST-1230,PLN-103,AGT-13,One Year,16,0.1,Electronic Check,No,2,No,,Active
+SUB-20533,2025-06-03,CUST-1282,PLN-103,AGT-08,Month-To-Month,32,0,Electronic Check,No,1,No,,Active
+SUB-20534,2025-09-27,CUST-1222,PLN-101,AGT-10,One Year,50,0.15,Mailed Check,No,1,No,,Active
+SUB-20535,2025-11-10,CUST-1160,PLN-101,AGT-13,One Year,31,0,ACH,No,1,No,,Active
+SUB-20536,2024-01-18,CUST-1123,PLN-101,AGT-15,Two Year,47,0.05,Electronic Check,No,0,No,,Active
+SUB-20537,2024-02-17,CUST-1006,PLN-101,AGT-03,Month-To-Month,29,0.05,Electronic Check,Yes,2,No,,Active
+SUB-20538,2024-02-23,CUST-1224,PLN-106,AGT-05,Month-To-Month,30,0.1,Mailed Check,No,1,Yes,2025-07-17,Service Outages
+SUB-20539,2025-08-03,CUST-1094,PLN-105,AGT-02,Two Year,7,0.1,Electronic Check,No,4,No,,Active
+SUB-20540,2024-06-22,CUST-1216,PLN-102,AGT-01,Month-To-Month,20,0.25,Electronic Check,Yes,0,No,,Active
+SUB-20541,2025-11-03,CUST-1165,PLN-101,AGT-10,Month-To-Month,48,0.15,Electronic Check,No,1,No,,Active
+SUB-20542,2024-04-15,CUST-1269,PLN-106,AGT-13,Month-To-Month,40,0,Credit Card,No,1,No,,Active
+SUB-20543,2025-07-11,CUST-1098,PLN-106,AGT-07,Month-To-Month,43,0.1,Mailed Check,Yes,0,No,,Active
+SUB-20544,2025-04-23,CUST-1237,PLN-104,AGT-06,Month-To-Month,,0,Credit Card,No,2,Yes,2024-07-22,High Monthly Price
+SUB-20545,2025-12-08,CUST-1318,PLN-101,AGT-10,Month-To-Month,9,0,Mailed Check,No,3,No,,Active
+SUB-20546,2025-08-17,CUST-1248,PLN-103,AGT-03,One Year,26,0.1,Mailed Check,No,0,Yes,2025-02-04,Service Outages
+SUB-20547,2025-10-19,CUST-1049,PLN-102,AGT-04,Month-To-Month,6,0.2,Credit Card,No,2,No,,Active
+SUB-20548,2025-05-12,CUST-1146,PLN-102,AGT-09,One Year,43,0.05,Electronic Check,No,3,No,,Active
+SUB-20549,2025-04-11,CUST-1137,PLN-106,AGT-08,Two Year,41,0.15,Electronic Check,Yes,0,No,,Active
+SUB-20550,2024-12-04,CUST-1192,PLN-102,AGT-10,Two Year,45,0,Electronic Check,No,3,No,,Active
+SUB-20551,2024-09-04,CUST-1232,PLN-102,AGT-01,One Year,56,0.1,Electronic Check,Yes,1,No,,Active
+SUB-20552,2025-07-03,CUST-1111,PLN-106,AGT-12,One Year,50,0.1,Credit Card,No,2,No,,Active
+SUB-20553,2025-06-15,CUST-1082,PLN-102,AGT-10,Month-To-Month,59,0.1,Electronic Check,No,3,No,,Active
+SUB-20554,2024-10-19,CUST-1083,PLN-103,AGT-13,Two Year,28,0.1,Mailed Check,No,0,No,,Active
+SUB-20555,2025-07-31,CUST-1343,PLN-101,AGT-14,Month-To-Month,60,0.1,Credit Card,No,1,No,,Active
+SUB-20556,2025-09-19,CUST-1256,PLN-102,AGT-14,Month-To-Month,22,0.15,ACH,Yes,1,No,,Active
+SUB-20557,2025-05-13,CUST-1342,PLN-104,AGT-01,Month-To-Month,39,0,Corporate Card,No,4,No,,Active
+SUB-20558,2025-10-20,CUST-1078,PLN-105,AGT-13,Month-To-Month,60,0,Mailed Check,Yes,1,No,,Active
+SUB-20559,2024-02-16,CUST-1291,PLN-105,AGT-13,Month-To-Month,12,0.05,Credit Card,No,1,No,,Active
+SUB-20560,2025-06-04,CUST-1254,PLN-102,AGT-07,Month-To-Month,39,0.05,ACH,No,0,Yes,2025-09-18,Competitor Offer
+SUB-20561,2024-05-27,CUST-1303,PLN-102,AGT-06,One Year,8,0,Corporate Card,Yes,2,No,,Active
+SUB-20562,2024-10-08,CUST-1096,PLN-103,AGT-14,One Year,34,0.2,Credit Card,No,6,No,,Active
+SUB-20563,2024-01-21,CUST-1133,PLN-105,AGT-13,Month-To-Month,33,0.25,ACH,No,0,No,,Active
+SUB-20564,2024-08-04,CUST-1342,PLN-106,AGT-02,Two Year,7,0.2,Credit Card,No,0,No,,Active
+SUB-20565,2024-10-23,CUST-1032,PLN-105,AGT-03,Month-To-Month,3,0.15,Corporate Card,Yes,4,Yes,2025-10-01,Relocation
+SUB-20566,2025-09-26,CUST-1172,PLN-102,AGT-11,Month-To-Month,39,0.1,Electronic Check,Yes,3,No,,Active
+SUB-20567,2025-10-22,CUST-1040,PLN-102,AGT-08,Month-To-Month,52,0,ACH,Yes,1,Yes,2024-12-17,Poor Support Experience
+SUB-20568,2025-10-03,CUST-1017,PLN-102,AGT-02,One Year,29,0.1,Corporate Card,No,2,No,,Active
+SUB-20569,2025-12-02,CUST-1170,PLN-101,AGT-14,One Year,54,0.05,ACH,Yes,2,No,,Active
+SUB-20570,2024-11-26,CUST-1006,PLN-103,AGT-11,Month-To-Month,3,0,Credit Card,Yes,3,No,,Active
+SUB-20571,2025-12-09,CUST-1318,PLN-105,AGT-07,Month-To-Month,3,0.05,Credit Card,No,3,Yes,2024-04-28,Competitor Offer
+SUB-20572,2025-08-30,CUST-1141,PLN-101,AGT-05,One Year,59,0,ACH,No,2,No,,Active
+SUB-20573,2024-01-27,CUST-1252,PLN-104,AGT-07,Month-To-Month,18,0.05,Mailed Check,No,3,Yes,2024-07-14,Poor Support Experience
+SUB-20574,2024-01-16,CUST-1233,PLN-106,AGT-14,Month-To-Month,17,0.2,Mailed Check,Yes,0,Yes,2025-05-25,Poor Support Experience
+SUB-20575,2024-05-11,CUST-1028,PLN-101,AGT-01,Two Year,58,0,Electronic Check,No,2,No,,Active
+SUB-20576,2025-11-10,CUST-1116,PLN-103,AGT-03,Month-To-Month,6,0.05,Corporate Card,No,2,Yes,2024-03-17,High Monthly Price
+SUB-20577,2025-10-10,CUST-1138,PLN-101,AGT-03,One Year,39,0.2,Electronic Check,Yes,5,No,,Active
+SUB-20578,2025-07-27,CUST-1309,PLN-104,AGT-06,One Year,53,0,Electronic Check,No,3,Yes,2024-09-10,Relocation
+SUB-20579,2024-02-06,CUST-1084,PLN-103,AGT-02,Month-To-Month,25,0.1,ACH,No,1,No,,Active
+SUB-20580,2025-06-12,CUST-1122,PLN-105,AGT-11,Month-To-Month,16,0,Credit Card,No,2,No,,Active
+SUB-20581,2025-10-08,CUST-1233,PLN-103,AGT-11,Month-To-Month,41,0.05,Corporate Card,No,4,Yes,2024-10-08,Relocation
+SUB-20582,2024-11-21,CUST-1207,PLN-104,AGT-09,One Year,38,0,Electronic Check,No,0,No,,Active
+SUB-20583,2025-10-12,CUST-1141,PLN-101,AGT-11,Month-To-Month,39,0.05,Corporate Card,No,2,Yes,2025-08-01,Relocation
+SUB-20584,2025-06-30,CUST-1296,PLN-104,AGT-08,Two Year,44,0,Credit Card,No,0,Yes,2025-11-27,Competitor Offer
+SUB-20585,2024-07-11,CUST-1107,PLN-101,AGT-15,Month-To-Month,11,0.25,Electronic Check,Yes,2,No,,Active
+SUB-20586,2025-10-28,CUST-1199,PLN-104,AGT-04,Month-To-Month,33,0.1,Electronic Check,Yes,1,Yes,2025-03-31,Relocation
+SUB-20587,2025-10-03,CUST-1010,PLN-105,AGT-14,Month-To-Month,32,0.1,Credit Card,Yes,1,Yes,2025-01-07,High Monthly Price
+SUB-20588,2024-01-05,CUST-1339,PLN-102,AGT-12,Two Year,20,0.1,Electronic Check,No,4,Yes,2024-01-09,Poor Support Experience
+SUB-20589,2024-12-13,CUST-1338,PLN-105,AGT-01,Month-To-Month,46,0.1,Corporate Card,No,1,No,,Active
+SUB-20590,2025-04-20,CUST-1115,PLN-104,AGT-08,One Year,13,0,Mailed Check,Yes,2,No,,Active
+SUB-20591,2024-04-12,CUST-1197,PLN-102,AGT-08,Month-To-Month,6,0,ACH,No,1,No,,Active
+SUB-20592,2025-04-06,CUST-1227,PLN-106,AGT-01,Two Year,30,0,Electronic Check,No,1,No,,Active
+SUB-20593,2024-05-02,CUST-1108,PLN-101,AGT-13,One Year,3,0.1,Electronic Check,No,1,No,,Active
+SUB-20594,2024-05-23,CUST-1164,PLN-105,AGT-09,Month-To-Month,54,0.15,Electronic Check,Yes,1,No,,Active
+SUB-20595,2025-12-05,CUST-1171,PLN-102,AGT-15,Two Year,26,0,Credit Card,No,3,No,,Active
+SUB-20596,2024-05-08,CUST-1278,PLN-104,AGT-11,Two Year,1,0.1,ACH,Yes,1,No,,Active
+SUB-20597,2024-04-17,CUST-1200,PLN-106,AGT-04,Two Year,13,0,Mailed Check,Yes,0,No,,Active
+SUB-20598,2025-06-09,CUST-1303,PLN-103,AGT-14,One Year,41,0.1,Corporate Card,No,3,Yes,2024-10-28,High Monthly Price
+SUB-20599,2024-10-10,CUST-1258,PLN-104,AGT-15,Month-To-Month,57,0.05,ACH,No,0,No,,Active
+SUB-20600,2024-07-28,CUST-1242,PLN-101,AGT-03,Month-To-Month,59,0.05,Electronic Check,No,0,Yes,2025-12-06,Service Outages
+SUB-20601,2025-05-09,CUST-1139,PLN-106,AGT-12,Month-To-Month,50,0,ACH,No,2,Yes,2025-11-10,Competitor Offer
+SUB-20602,2025-07-27,CUST-1204,PLN-106,AGT-06,One Year,10,0,Mailed Check,Yes,2,No,,Active
+SUB-20603,2024-11-15,CUST-1260,PLN-102,AGT-12,Month-To-Month,17,0.2,Electronic Check,Yes,2,No,,Active
+SUB-20604,2025-09-15,CUST-1130,PLN-103,AGT-12,One Year,42,0,Credit Card,Yes,1,No,,Active
+SUB-20605,2025-08-18,CUST-1220,PLN-101,AGT-05,Month-To-Month,14,0,Electronic Check,No,1,Yes,2025-09-15,High Monthly Price
+SUB-20606,2025-07-29,CUST-1263,PLN-103,AGT-05,One Year,42,0.25,Corporate Card,No,1,No,,Active
+SUB-20607,2025-10-08,CUST-1331,PLN-102,AGT-13,One Year,31,0,Credit Card,Yes,2,No,,Active
+SUB-20608,2025-08-11,CUST-1200,PLN-102,AGT-08,One Year,10,0.1,Corporate Card,No,1,No,,Active
+SUB-20609,2025-02-28,CUST-1298,PLN-106,AGT-02,Month-To-Month,48,0,Electronic Check,No,0,No,,Active
+SUB-20610,2025-01-08,CUST-1294,PLN-102,AGT-03,Month-To-Month,56,0.2,Electronic Check,Yes,1,No,,Active
+SUB-20611,2025-11-01,CUST-1299,PLN-105,AGT-03,One Year,41,0,Credit Card,Yes,2,No,,Active
+SUB-20612,2024-01-08,CUST-1343,PLN-106,AGT-08,Month-To-Month,14,0,Electronic Check,Yes,2,No,,Active
+SUB-20613,2025-03-27,CUST-1037,PLN-102,AGT-13,One Year,52,0,ACH,No,3,No,,Active
+SUB-20614,2025-11-18,CUST-1208,PLN-106,AGT-06,Month-To-Month,23,0.15,Electronic Check,No,1,No,,Active
+SUB-20615,2025-05-18,CUST-1079,PLN-102,AGT-05,One Year,7,0.05,Electronic Check,No,0,No,,Active
+SUB-20616,2024-02-09,CUST-1206,PLN-104,AGT-04,Month-To-Month,38,0.05,Credit Card,Yes,3,No,,Active
+SUB-20617,2025-09-06,CUST-1071,PLN-106,AGT-03,Month-To-Month,55,0.1,Mailed Check,No,1,No,,Active
+SUB-20618,2025-01-14,CUST-1203,PLN-104,AGT-09,Two Year,57,0.15,Mailed Check,No,4,No,,Active
+SUB-20619,2024-09-14,CUST-1089,PLN-103,AGT-08,One Year,20,0.05,Credit Card,No,0,No,,Active
+SUB-20620,2025-03-17,CUST-1161,PLN-101,AGT-06,One Year,4,0,Electronic Check,No,3,No,,Active
+SUB-20621,2025-07-31,CUST-1029,PLN-102,AGT-04,Month-To-Month,31,0,Mailed Check,No,2,No,,Active
+SUB-20622,2025-06-13,CUST-1192,PLN-102,AGT-11,Two Year,22,0.15,Electronic Check,No,2,No,,Active
+SUB-20623,2024-02-12,CUST-1257,PLN-103,AGT-01,Month-To-Month,51,0.05,Mailed Check,No,2,Yes,2024-09-06,High Monthly Price
+SUB-20624,2025-01-08,CUST-1057,PLN-106,AGT-14,One Year,44,0,Corporate Card,No,2,No,,Active
+SUB-20625,2025-01-10,CUST-1052,PLN-102,AGT-08,Month-To-Month,37,0.05,Electronic Check,Yes,1,No,,Active
+SUB-20626,2025-03-08,CUST-1045,PLN-105,AGT-15,Month-To-Month,22,0,ACH,Yes,3,No,,Active
+SUB-20627,2024-09-15,CUST-1143,PLN-102,AGT-11,Two Year,9,0,Credit Card,No,1,No,,Active
+SUB-20628,2025-03-02,CUST-1042,PLN-106,AGT-09,One Year,21,0.15,Electronic Check,Yes,2,No,,Active
+SUB-20629,2025-08-20,CUST-1346,PLN-102,AGT-13,Month-To-Month,34,0.1,Electronic Check,Yes,2,No,,Active
+SUB-20630,2024-04-09,CUST-1254,PLN-104,AGT-15,One Year,57,0.1,Electronic Check,No,2,No,,Active
+SUB-20631,2024-08-08,CUST-1226,PLN-106,AGT-10,One Year,24,0.25,ACH,No,3,No,,Active
+SUB-20632,2024-02-12,CUST-1110,PLN-103,AGT-05,Month-To-Month,57,0,Electronic Check,No,1,No,,Active
+SUB-20633,2025-04-30,CUST-1316,PLN-103,AGT-02,One Year,37,0.05,Electronic Check,Yes,2,No,,Active
+SUB-20634,2024-07-25,CUST-1133,PLN-105,AGT-11,Month-To-Month,22,0,Corporate Card,No,1,No,,Active
+SUB-20635,2025-10-13,CUST-1112,PLN-102,AGT-04,Month-To-Month,33,0,Electronic Check,No,0,No,,Active
+SUB-20636,2025-02-17,CUST-1288,PLN-102,AGT-01,One Year,36,0,ACH,No,3,No,,Active
+SUB-20637,2024-05-17,CUST-1156,PLN-104,AGT-05,Month-To-Month,31,0.05,Credit Card,No,1,No,,Active
+SUB-20638,2025-02-28,CUST-1316,PLN-104,AGT-07,Month-To-Month,52,0.15,Credit Card,No,3,No,,Active
+SUB-20639,2025-11-03,CUST-1123,PLN-104,AGT-14,Month-To-Month,1,0.1,Corporate Card,No,2,No,,Active
+SUB-20640,2024-09-18,CUST-1219,PLN-102,AGT-15,Two Year,47,0,Credit Card,Yes,2,Yes,2025-08-26,Competitor Offer
+SUB-20641,2024-05-31,CUST-1080,PLN-102,AGT-02,Two Year,37,0,Mailed Check,No,0,No,,Active
+SUB-20642,2025-01-31,CUST-1096,PLN-102,AGT-14,Month-To-Month,32,0,Electronic Check,No,2,Yes,2025-05-04,Service Outages
+SUB-20643,2025-08-19,CUST-1223,PLN-103,AGT-08,One Year,58,0.1,Corporate Card,No,2,No,,Active
+SUB-20644,2024-02-14,CUST-1037,PLN-106,AGT-15,Month-To-Month,60,0.1,ACH,No,2,No,,Active
+SUB-20645,2024-02-29,CUST-1031,PLN-102,AGT-13,One Year,15,0,Credit Card,No,2,No,,Active
+SUB-20646,2025-04-15,CUST-1223,PLN-105,AGT-01,Two Year,4,0,Electronic Check,No,2,Yes,2024-04-27,Service Outages
+SUB-20647,2024-07-10,CUST-1081,PLN-102,AGT-05,Month-To-Month,49,0,Mailed Check,No,2,No,,Active
+SUB-20648,2025-11-23,CUST-1214,PLN-102,AGT-05,Month-To-Month,24,0.2,Credit Card,No,2,No,,Active
+SUB-20649,2024-10-03,CUST-1222,PLN-101,AGT-13,One Year,42,0.05,ACH,Yes,0,Yes,2024-09-13,Service Outages
+SUB-20650,2025-11-22,CUST-1082,PLN-103,AGT-09,Month-To-Month,15,0.05,Corporate Card,No,0,No,,Active
+SUB-20651,2024-10-17,CUST-1189,PLN-104,AGT-15,Two Year,26,0.25,Credit Card,Yes,4,No,,Active
+SUB-20652,2025-07-17,CUST-1028,PLN-106,AGT-11,Month-To-Month,54,0,Credit Card,Yes,0,No,,Active
+SUB-20653,2025-08-02,CUST-1026,PLN-102,AGT-04,One Year,8,0.1,Credit Card,No,2,No,,Active
+SUB-20654,2025-10-16,CUST-1210,PLN-104,AGT-10,One Year,,0.05,ACH,No,3,No,,Active
+SUB-20655,2025-08-14,CUST-1080,PLN-102,AGT-06,Month-To-Month,43,0,Electronic Check,Yes,3,No,,Active
+SUB-20656,2025-05-02,CUST-1109,PLN-105,AGT-12,Month-To-Month,48,0.1,Credit Card,No,0,No,,Active
+SUB-20657,2025-08-06,CUST-1167,PLN-105,AGT-12,One Year,49,0,Electronic Check,Yes,3,Yes,2024-05-13,Service Outages
+SUB-20658,2025-05-26,CUST-1333,PLN-102,AGT-05,Two Year,17,0.1,Credit Card,Yes,0,No,,Active
+SUB-20659,2024-08-09,CUST-1170,PLN-105,AGT-05,Month-To-Month,9,0,Electronic Check,No,3,Yes,2024-04-05,Competitor Offer
+SUB-20660,2024-05-03,CUST-1025,PLN-103,AGT-06,One Year,10,0,Electronic Check,Yes,1,No,,Active
+SUB-20661,2025-10-21,CUST-1038,PLN-102,AGT-08,One Year,17,0,Electronic Check,Yes,0,No,,Active
+SUB-20662,2024-07-12,CUST-1291,PLN-103,AGT-03,One Year,43,0.05,Electronic Check,No,0,Yes,,Service Outages
+SUB-20663,2025-08-29,CUST-1236,PLN-102,AGT-01,Month-To-Month,53,0.1,Electronic Check,No,3,Yes,2025-04-15,Service Outages
+SUB-20664,2024-05-04,CUST-1007,PLN-103,AGT-13,One Year,29,0,ACH,No,3,No,,Active
+SUB-20665,2025-09-16,CUST-1135,PLN-105,AGT-14,Two Year,19,0.05,Mailed Check,No,2,No,,Active
+SUB-20666,2024-10-20,CUST-1164,PLN-103,AGT-07,One Year,1,0,Electronic Check,No,0,No,,Active
+SUB-20667,2024-06-04,CUST-1178,PLN-102,AGT-09,Two Year,15,0.05,Mailed Check,No,5,No,,Active
+SUB-20668,2025-06-08,CUST-1214,PLN-103,AGT-03,Month-To-Month,46,0,ACH,No,1,No,,Active
+SUB-20669,2024-04-26,CUST-1090,PLN-105,AGT-03,Two Year,8,0,Electronic Check,No,1,No,,Active
+SUB-20670,2025-07-05,CUST-1062,PLN-105,AGT-11,Two Year,58,0.05,Electronic Check,Yes,0,No,,Active
+SUB-20671,2024-02-27,CUST-1319,PLN-102,AGT-06,Month-To-Month,38,0.2,Corporate Card,No,1,No,,Active
+SUB-20672,2025-07-22,CUST-1266,PLN-106,AGT-12,Two Year,29,0.1,Mailed Check,No,3,No,,Active
+SUB-20673,2025-07-17,CUST-1006,PLN-104,AGT-15,One Year,2,0.25,ACH,Yes,3,No,,Active
+SUB-20674,2025-02-11,CUST-1081,PLN-103,AGT-12,Two Year,,0.15,Corporate Card,No,2,No,,Active
+SUB-20675,2024-07-08,CUST-1140,PLN-104,AGT-10,One Year,21,0,Mailed Check,Yes,2,No,,Active
+SUB-20676,2024-06-13,CUST-1310,PLN-104,AGT-10,Month-To-Month,,0,Credit Card,Yes,1,Yes,2025-08-24,High Monthly Price
+SUB-20677,2025-12-23,CUST-1167,PLN-105,AGT-02,One Year,31,0,Credit Card,No,0,No,,Active
+SUB-20678,2025-09-14,CUST-1241,PLN-102,AGT-15,Two Year,54,0,Credit Card,No,2,No,,Active
+SUB-20679,2025-02-06,CUST-1193,PLN-102,AGT-05,Two Year,22,0.1,Credit Card,No,2,No,,Active
+SUB-20680,2024-01-13,CUST-1218,PLN-106,AGT-10,Month-To-Month,53,0,Mailed Check,No,3,No,,Active
+SUB-20681,2024-10-21,CUST-1181,PLN-102,AGT-02,Month-To-Month,10,0,Corporate Card,No,2,No,,Active
+SUB-20682,2025-12-07,CUST-1036,PLN-102,AGT-09,Two Year,59,0.1,Electronic Check,No,0,No,,Active
+SUB-20683,2024-12-17,CUST-1053,PLN-106,AGT-10,Month-To-Month,56,0.1,Electronic Check,No,1,Yes,2025-06-23,Relocation
+SUB-20684,2024-08-30,CUST-1267,PLN-103,AGT-15,One Year,55,0.1,Mailed Check,No,0,No,,Active
+SUB-20685,2024-09-03,CUST-1111,PLN-106,AGT-07,Two Year,14,0.05,Credit Card,Yes,2,No,,Active
+SUB-20686,2025-04-11,CUST-1038,PLN-101,AGT-12,Two Year,42,0.05,Credit Card,No,0,No,,Active
+SUB-20687,2024-05-27,CUST-1131,PLN-103,AGT-13,One Year,23,0.05,Electronic Check,No,0,No,,Active
+SUB-20688,2024-01-13,CUST-1180,PLN-101,AGT-09,One Year,1,0.2,Mailed Check,No,1,No,,Active
+SUB-20689,2025-12-20,CUST-1069,PLN-102,AGT-06,Month-To-Month,22,0,Electronic Check,Yes,1,No,,Active
+SUB-20690,2025-04-07,CUST-1164,PLN-104,AGT-07,Month-To-Month,30,0,Mailed Check,No,1,No,,Active
+SUB-20691,2025-07-26,CUST-1154,PLN-104,AGT-12,One Year,3,0,Electronic Check,No,3,No,,Active
+SUB-20692,2025-06-18,CUST-1208,PLN-106,AGT-14,One Year,56,0,Electronic Check,Yes,1,No,,Active
+SUB-20693,2025-01-08,CUST-1323,PLN-104,AGT-14,Month-To-Month,43,0.1,Corporate Card,Yes,1,Yes,2024-12-06,Relocation
+SUB-20694,2024-02-27,CUST-1120,PLN-103,AGT-10,Two Year,22,0.05,Credit Card,No,0,No,,Active
+SUB-20695,2024-09-29,CUST-1255,PLN-103,AGT-10,Month-To-Month,45,0,Electronic Check,Yes,0,No,,Active
+SUB-20696,2025-02-24,CUST-1126,PLN-106,AGT-14,Two Year,32,0.05,Electronic Check,No,3,No,,Active
+SUB-20697,2024-08-28,CUST-1040,PLN-101,AGT-07,One Year,35,0,Electronic Check,Yes,3,No,,Active
+SUB-20698,2025-04-02,CUST-1037,PLN-103,AGT-15,One Year,32,0.1,Corporate Card,No,5,No,,Active
+SUB-20699,2025-04-24,CUST-1019,PLN-102,AGT-02,One Year,23,0,Credit Card,Yes,3,No,,Active
+SUB-20700,2024-08-02,CUST-1028,PLN-105,AGT-02,Month-To-Month,44,0.15,Credit Card,Yes,2,No,,Active
+SUB-20701,2024-07-07,CUST-1006,PLN-106,AGT-03,Two Year,7,0.15,Corporate Card,No,1,No,,Active
+SUB-20702,2025-05-28,CUST-1170,PLN-106,AGT-05,Month-To-Month,48,0,Electronic Check,No,3,No,,Active
+SUB-20703,2024-04-17,CUST-1291,PLN-101,AGT-10,Two Year,3,0,Credit Card,No,4,Yes,2025-06-14,Poor Support Experience
+SUB-20704,2024-12-05,CUST-1346,PLN-102,AGT-12,Month-To-Month,28,0.05,Electronic Check,No,0,Yes,2024-11-26,High Monthly Price
+SUB-20705,2025-04-01,CUST-1052,PLN-102,AGT-02,Two Year,58,0,Electronic Check,Yes,2,No,,Active
+SUB-20706,2024-07-21,CUST-1077,PLN-105,AGT-05,One Year,28,0.1,Credit Card,No,0,No,,Active
+SUB-20707,2024-06-17,CUST-1349,PLN-102,AGT-01,Two Year,,0.05,Electronic Check,No,4,Yes,2025-05-16,Competitor Offer
+SUB-20708,2025-06-08,CUST-1081,PLN-101,AGT-05,Month-To-Month,32,0.2,Credit Card,Yes,3,Yes,2025-09-24,Relocation
+SUB-20709,2025-04-21,CUST-1241,PLN-102,AGT-07,Month-To-Month,14,0,Electronic Check,Yes,2,No,,Active
+SUB-20710,2025-06-04,CUST-1132,PLN-103,AGT-13,Two Year,48,0.05,Electronic Check,Yes,1,No,,Active
+SUB-20711,2024-12-30,CUST-1111,PLN-104,AGT-12,Month-To-Month,6,0.05,Electronic Check,No,3,Yes,2025-04-04,Relocation
+SUB-20712,2025-08-12,CUST-1149,PLN-101,AGT-10,Month-To-Month,31,0.05,Electronic Check,No,0,No,,Active
+SUB-20713,2024-10-10,CUST-1058,PLN-106,AGT-06,Two Year,31,0,Credit Card,Yes,3,No,,Active
+SUB-20714,2025-09-07,CUST-1247,PLN-106,AGT-14,Month-To-Month,60,0,ACH,Yes,0,No,,Active
+SUB-20715,2024-11-21,CUST-1031,PLN-101,AGT-09,Two Year,5,0.2,Credit Card,No,0,No,,Active
+SUB-20716,2025-11-20,CUST-1348,PLN-104,AGT-13,Month-To-Month,8,0.1,Credit Card,Yes,0,Yes,2025-01-05,Relocation
+SUB-20717,2025-05-28,CUST-1102,PLN-106,AGT-11,Two Year,48,0.1,Credit Card,No,1,No,,Active
+SUB-20718,2024-04-11,CUST-1219,PLN-104,AGT-09,Month-To-Month,26,0.2,Mailed Check,Yes,1,No,,Active
+SUB-20719,2024-05-15,CUST-1012,PLN-105,AGT-08,Month-To-Month,59,0.2,Credit Card,Yes,3,No,,Active
+SUB-20720,2025-02-09,CUST-1049,PLN-105,AGT-01,Month-To-Month,35,0.15,Mailed Check,No,3,Yes,2025-04-04,Competitor Offer
+SUB-20721,2024-08-27,CUST-1123,PLN-106,AGT-10,One Year,59,0.1,Credit Card,No,1,No,,Active
+SUB-20722,2024-05-18,CUST-1070,PLN-101,AGT-06,Month-To-Month,46,0,Electronic Check,No,0,Yes,2025-01-07,Competitor Offer
+SUB-20723,2025-11-06,CUST-1092,PLN-104,AGT-11,Two Year,,0,Electronic Check,No,5,No,,Active
+SUB-20724,2024-12-19,CUST-1321,PLN-102,AGT-05,One Year,20,0.05,Corporate Card,No,3,Yes,2025-01-02,Relocation
+SUB-20725,2024-11-11,CUST-1304,PLN-106,AGT-13,Month-To-Month,31,0.15,Corporate Card,No,2,No,,Active
+SUB-20726,2025-07-21,CUST-1190,PLN-101,AGT-10,Two Year,,0.05,Electronic Check,Yes,1,No,,Active
+SUB-20727,2025-06-03,CUST-1075,PLN-102,AGT-09,One Year,48,0,Corporate Card,No,5,No,,Active
+SUB-20728,2024-01-07,CUST-1176,PLN-102,AGT-10,Month-To-Month,26,0.15,ACH,No,3,No,,Active
+SUB-20729,2024-04-17,CUST-1301,PLN-106,AGT-05,One Year,24,0,Electronic Check,Yes,2,No,,Active
+SUB-20730,2025-11-14,CUST-1012,PLN-103,AGT-08,Two Year,23,0.1,Corporate Card,No,0,No,,Active
+SUB-20731,2024-04-20,CUST-1218,PLN-105,AGT-13,Month-To-Month,48,0,ACH,Yes,2,Yes,2024-07-09,Poor Support Experience
+SUB-20732,2025-08-08,CUST-1160,PLN-103,AGT-13,Two Year,42,0,Mailed Check,No,2,Yes,2025-10-22,Relocation
+SUB-20733,2024-12-14,CUST-1063,PLN-101,AGT-14,Month-To-Month,28,0.2,Corporate Card,No,1,No,,Active
+SUB-20734,2024-06-29,CUST-1157,PLN-106,AGT-13,Month-To-Month,5,0.05,Electronic Check,Yes,1,No,,Active
+SUB-20735,2025-01-23,CUST-1224,PLN-103,AGT-10,Month-To-Month,8,0.1,Electronic Check,Yes,0,No,,Active
+SUB-20736,2024-09-27,CUST-1107,PLN-104,AGT-03,One Year,17,0.2,Electronic Check,No,2,No,,Active
+SUB-20737,2025-11-29,CUST-1194,PLN-105,AGT-09,Two Year,50,0.05,Corporate Card,No,0,No,,Active
+SUB-20738,2024-09-03,CUST-1069,PLN-104,AGT-09,Month-To-Month,54,0.05,Mailed Check,No,1,No,,Active
+SUB-20739,2025-10-31,CUST-1087,PLN-102,AGT-08,One Year,45,0.1,ACH,No,1,No,,Active
+SUB-20740,2024-06-28,CUST-1041,PLN-104,AGT-03,One Year,17,0,Credit Card,Yes,1,No,,Active
+SUB-20741,2025-02-07,CUST-1148,PLN-103,AGT-11,Month-To-Month,3,0.1,Electronic Check,No,1,Yes,2025-04-14,Competitor Offer
+SUB-20742,2025-09-25,CUST-1086,PLN-102,AGT-12,Two Year,22,0.05,ACH,No,1,No,,Active
+SUB-20743,2024-11-25,CUST-1175,PLN-106,AGT-08,Two Year,50,0,Mailed Check,Yes,1,No,,Active
+SUB-20744,2024-07-01,CUST-1032,PLN-105,AGT-09,Month-To-Month,8,0.05,Electronic Check,No,3,Yes,2025-10-15,Poor Support Experience
+SUB-20745,2025-03-12,CUST-1176,PLN-106,AGT-03,Month-To-Month,37,0.1,Credit Card,Yes,1,Yes,2024-06-18,Relocation
+SUB-20746,2024-07-11,CUST-1134,PLN-102,AGT-14,One Year,17,0,Electronic Check,Yes,3,No,,Active
+SUB-20747,2025-08-13,CUST-1242,PLN-101,AGT-12,Two Year,30,0.05,Credit Card,No,0,No,,Active
+SUB-20748,2025-10-19,CUST-1061,PLN-101,AGT-02,Month-To-Month,49,0.05,Electronic Check,No,2,No,,Active
+SUB-20749,2024-06-21,CUST-1270,PLN-103,AGT-10,Two Year,34,0,Credit Card,No,5,No,,Active
+SUB-20750,2024-01-27,CUST-1195,PLN-104,AGT-02,Month-To-Month,40,0.15,Electronic Check,No,3,No,,Active
+SUB-20751,2025-01-24,CUST-1145,PLN-101,AGT-12,Month-To-Month,22,0.05,Credit Card,No,0,No,,Active
+SUB-20752,2025-05-12,CUST-1235,PLN-103,AGT-11,Two Year,23,0.05,ACH,No,2,No,,Active
+SUB-20753,2024-09-08,CUST-1132,PLN-106,AGT-06,One Year,17,0.05,Mailed Check,No,2,No,,Active
+SUB-20754,2025-08-20,CUST-1338,PLN-101,AGT-12,One Year,20,0,Credit Card,No,1,No,,Active
+SUB-20755,2024-07-15,CUST-1287,PLN-101,AGT-08,One Year,28,0.25,Credit Card,Yes,2,No,,Active
+SUB-20756,2024-11-17,CUST-1238,PLN-102,AGT-03,Month-To-Month,6,0,Electronic Check,No,1,No,,Active
+SUB-20757,2024-11-15,CUST-1151,PLN-102,AGT-09,Month-To-Month,16,0,Credit Card,Yes,2,No,,Active
+SUB-20758,2025-07-25,CUST-1107,PLN-104,AGT-09,Month-To-Month,39,0.05,Electronic Check,No,0,Yes,2025-10-21,Relocation
+SUB-20759,2024-06-30,CUST-1036,PLN-101,AGT-15,Two Year,34,0,Corporate Card,Yes,1,No,,Active
+SUB-20760,2024-09-25,CUST-1103,PLN-102,AGT-13,Month-To-Month,47,0.05,Credit Card,No,4,Yes,2025-09-05,Relocation
+SUB-20761,2025-08-19,CUST-1280,PLN-101,AGT-05,One Year,56,0.15,Electronic Check,Yes,2,No,,Active
+SUB-20762,2024-08-12,CUST-1177,PLN-106,AGT-12,Month-To-Month,53,0,ACH,No,1,No,,Active
+SUB-20763,2025-12-13,CUST-1091,PLN-101,AGT-12,Two Year,26,0,Electronic Check,Yes,3,No,,Active
+SUB-20764,2024-08-25,CUST-1308,PLN-101,AGT-06,One Year,59,0.25,Electronic Check,No,2,No,,Active
+SUB-20765,2024-03-23,CUST-1330,PLN-103,AGT-11,Two Year,17,0,Electronic Check,No,1,No,,Active
+SUB-20766,2025-05-25,CUST-1162,PLN-106,AGT-07,Month-To-Month,21,0,Corporate Card,Yes,2,No,,Active
+SUB-20767,2025-04-02,CUST-1096,PLN-102,AGT-06,Two Year,50,0,ACH,Yes,1,No,,Active
+SUB-20768,2024-05-12,CUST-1014,PLN-102,AGT-08,Month-To-Month,10,0,ACH,No,1,No,,Active
+SUB-20769,2024-08-01,CUST-1043,PLN-104,AGT-11,Month-To-Month,59,0.15,Credit Card,Yes,1,No,,Active
+SUB-20770,2024-01-02,CUST-1173,PLN-103,AGT-09,One Year,,0.1,Credit Card,No,4,No,,Active
+SUB-20771,2024-10-23,CUST-1330,PLN-102,AGT-09,Two Year,58,0.05,Electronic Check,Yes,4,Yes,2024-10-31,Poor Support Experience
+SUB-20772,2024-05-08,CUST-1103,PLN-102,AGT-12,Two Year,12,0,Credit Card,No,2,No,,Active
+SUB-20773,2024-01-02,CUST-1079,PLN-105,AGT-11,Month-To-Month,3,0.05,Electronic Check,No,2,No,,Active
+SUB-20774,2025-09-20,CUST-1184,PLN-105,AGT-05,Two Year,44,0.15,Electronic Check,No,1,No,,Active
+SUB-20775,2025-08-14,CUST-1097,PLN-102,AGT-04,Month-To-Month,58,0.05,Electronic Check,Yes,0,Yes,2024-06-18,Relocation
+SUB-20776,2024-06-24,CUST-1224,PLN-105,AGT-05,One Year,48,0.1,Credit Card,Yes,1,No,,Active
+SUB-20777,2025-01-07,CUST-1061,PLN-103,AGT-07,One Year,46,0.1,Credit Card,No,3,Yes,2025-03-18,Relocation
+SUB-20778,2025-09-22,CUST-1345,PLN-106,AGT-06,Month-To-Month,40,0,ACH,No,2,No,,Active
+SUB-20779,2025-05-04,CUST-1203,PLN-106,AGT-15,Two Year,41,0,Credit Card,No,0,No,,Active
+SUB-20780,2025-12-20,CUST-1116,PLN-103,AGT-11,One Year,10,0.05,Credit Card,No,2,No,,Active
+SUB-20781,2024-04-04,CUST-1330,PLN-102,AGT-13,Month-To-Month,37,0.1,Credit Card,No,0,No,,Active
+SUB-20782,2024-01-23,CUST-1306,PLN-101,AGT-14,One Year,48,0,Electronic Check,No,1,Yes,2025-03-23,Competitor Offer
+SUB-20783,2025-09-25,CUST-1025,PLN-102,AGT-12,Month-To-Month,31,0,Electronic Check,No,0,No,,Active
+SUB-20784,2024-05-19,CUST-1254,PLN-102,AGT-14,One Year,48,0,Electronic Check,No,1,Yes,2025-11-08,Poor Support Experience
+SUB-20785,2025-09-04,CUST-1170,PLN-101,AGT-05,Month-To-Month,24,0,Credit Card,Yes,1,Yes,2024-06-27,Poor Support Experience
+SUB-20786,2024-05-23,CUST-1348,PLN-105,AGT-04,One Year,49,0.15,Electronic Check,No,2,No,,Active
+SUB-20787,2024-07-30,CUST-1121,PLN-104,AGT-11,Two Year,9,0.15,Electronic Check,Yes,0,No,,Active
+SUB-20788,2024-06-21,CUST-1077,PLN-106,AGT-15,Month-To-Month,10,0.05,Electronic Check,No,2,Yes,2025-01-20,High Monthly Price
+SUB-20789,2025-04-13,CUST-1162,PLN-102,AGT-13,Month-To-Month,54,0.05,Corporate Card,Yes,4,No,,Active
+SUB-20790,2025-02-03,CUST-1240,PLN-102,AGT-13,One Year,56,0,ACH,Yes,3,No,,Active
+SUB-20791,2024-07-11,CUST-1149,PLN-101,AGT-15,Two Year,60,0.05,Credit Card,No,2,No,,Active
+SUB-20792,2025-05-31,CUST-1061,PLN-101,AGT-01,One Year,52,0,Credit Card,No,1,No,,Active
+SUB-20793,2024-08-15,CUST-1035,PLN-104,AGT-08,Month-To-Month,42,0,Electronic Check,No,4,No,,Active
+SUB-20794,2025-04-15,CUST-1065,PLN-102,AGT-10,Month-To-Month,15,0.1,ACH,Yes,1,No,,Active
+SUB-20795,2025-07-29,CUST-1075,PLN-103,AGT-06,One Year,23,0,Credit Card,Yes,4,No,,Active
+SUB-20796,2025-02-07,CUST-1250,PLN-104,AGT-07,Two Year,1,0,ACH,Yes,0,No,,Active
+SUB-20797,2024-07-20,CUST-1305,PLN-104,AGT-08,Month-To-Month,55,0.1,Electronic Check,No,1,Yes,2024-03-24,Service Outages
+SUB-20798,2024-03-10,CUST-1018,PLN-104,AGT-01,One Year,39,0,ACH,No,0,No,,Active
+SUB-20799,2025-07-13,CUST-1069,PLN-105,AGT-07,Month-To-Month,4,0.15,Electronic Check,No,2,No,,Active
+SUB-20800,2025-06-14,CUST-1302,PLN-102,AGT-06,Month-To-Month,49,0,Electronic Check,No,2,No,,Active
+SUB-20801,2024-06-07,CUST-1209,PLN-102,AGT-05,Two Year,58,0,Credit Card,No,2,No,,Active
+SUB-20802,2024-03-03,CUST-1189,PLN-103,AGT-07,Month-To-Month,12,0,ACH,No,3,Yes,2024-12-10,High Monthly Price
+SUB-20803,2025-11-28,CUST-1305,PLN-103,AGT-12,Month-To-Month,27,0.1,Corporate Card,No,4,No,,Active
+SUB-20804,2024-12-12,CUST-1296,PLN-101,AGT-06,Month-To-Month,5,0,Credit Card,Yes,2,No,,Active
+SUB-20805,2025-05-30,CUST-1129,PLN-104,AGT-12,One Year,3,0.05,Credit Card,Yes,0,No,,Active
+SUB-20806,2024-05-08,CUST-1216,PLN-101,AGT-13,One Year,4,0.15,ACH,No,0,No,,Active
+SUB-20807,2024-09-27,CUST-1197,PLN-101,AGT-02,One Year,39,0.2,Electronic Check,No,3,No,,Active
+SUB-20808,2025-04-18,CUST-1300,PLN-106,AGT-04,One Year,42,0,Electronic Check,No,1,No,,Active
+SUB-20809,2025-05-17,CUST-1051,PLN-102,AGT-09,One Year,41,0.05,Electronic Check,No,2,Yes,2025-01-15,Relocation
+SUB-20810,2025-09-30,CUST-1094,PLN-102,AGT-05,Two Year,24,0.1,Credit Card,Yes,2,No,,Active
+SUB-20811,2025-12-13,CUST-1034,PLN-105,AGT-11,Month-To-Month,41,0,Credit Card,No,2,Yes,2024-10-07,Relocation
+SUB-20812,2025-02-22,CUST-1332,PLN-105,AGT-10,Month-To-Month,42,0.1,Mailed Check,No,4,Yes,2025-08-20,Relocation
+SUB-20813,2025-07-27,CUST-1038,PLN-102,AGT-15,Month-To-Month,33,0.05,ACH,Yes,2,No,,Active
+SUB-20814,2024-11-20,CUST-1092,PLN-105,AGT-08,Month-To-Month,22,0.05,Electronic Check,No,2,Yes,2024-12-21,High Monthly Price
+SUB-20815,2024-12-27,CUST-1254,PLN-101,AGT-02,Two Year,2,0.1,Mailed Check,No,4,Yes,2025-06-08,High Monthly Price
+SUB-20816,2024-05-15,CUST-1043,PLN-101,AGT-12,Month-To-Month,,0.1,Electronic Check,No,5,Yes,2025-12-03,Competitor Offer
+SUB-20817,2025-05-24,CUST-1063,PLN-103,AGT-09,Two Year,27,0,Electronic Check,No,0,No,,Active
+SUB-20818,2025-01-21,CUST-1167,PLN-101,AGT-10,Two Year,10,0.15,Electronic Check,Yes,0,No,,Active
+SUB-20819,2025-02-01,CUST-1038,PLN-103,AGT-02,One Year,,0.05,Electronic Check,No,0,No,,Active
+SUB-20820,2024-01-19,CUST-1130,PLN-106,AGT-12,Month-To-Month,7,0,Credit Card,Yes,1,No,,Active
+SUB-20821,2024-07-24,CUST-1162,PLN-104,AGT-01,Month-To-Month,46,0,Credit Card,Yes,2,No,,Active
+SUB-20822,2025-06-04,CUST-1226,PLN-102,AGT-04,Two Year,43,0,Credit Card,No,1,No,,Active
+SUB-20823,2025-04-25,CUST-1125,PLN-102,AGT-06,Month-To-Month,19,0.1,Credit Card,No,0,No,,Active
+SUB-20824,2024-02-28,CUST-1307,PLN-103,AGT-13,Month-To-Month,25,0.05,ACH,Yes,1,No,,Active
+SUB-20825,2025-01-11,CUST-1056,PLN-103,AGT-07,Month-To-Month,60,0,Electronic Check,No,0,No,,Active
+SUB-20826,2025-10-14,CUST-1257,PLN-101,AGT-06,Month-To-Month,18,0,Electronic Check,Yes,2,No,,Active
+SUB-20827,2025-02-05,CUST-1045,PLN-103,AGT-09,Two Year,45,0.05,ACH,No,1,No,,Active
+SUB-20828,2025-06-23,CUST-1340,PLN-106,AGT-02,Two Year,28,0,Credit Card,Yes,2,No,,Active
+SUB-20829,2024-04-07,CUST-1115,PLN-102,AGT-03,Month-To-Month,45,0.1,Credit Card,Yes,1,No,,Active
+SUB-20830,2025-10-19,CUST-1325,PLN-102,AGT-11,One Year,9,0.1,Mailed Check,No,1,No,,Active
+SUB-20831,2024-08-14,CUST-1144,PLN-103,AGT-12,Month-To-Month,51,0,Credit Card,Yes,2,No,,Active
+SUB-20832,2024-10-04,CUST-1144,PLN-106,AGT-12,Month-To-Month,53,0,Corporate Card,No,2,No,,Active
+SUB-20833,2025-02-08,CUST-1323,PLN-103,AGT-12,One Year,7,0.2,Electronic Check,No,1,Yes,2024-08-24,Relocation
+SUB-20834,2025-05-11,CUST-1113,PLN-102,AGT-01,Month-To-Month,4,0,Mailed Check,No,3,Yes,2024-10-17,Service Outages
+SUB-20835,2024-06-22,CUST-1226,PLN-102,AGT-09,Month-To-Month,14,0.1,Electronic Check,Yes,0,No,,Active
+SUB-20836,2024-02-29,CUST-1172,PLN-103,AGT-07,Month-To-Month,55,0,Corporate Card,Yes,2,No,,Active
+SUB-20837,2024-06-05,CUST-1349,PLN-102,AGT-15,Month-To-Month,37,0.05,Mailed Check,No,3,Yes,2025-03-26,High Monthly Price
+SUB-20838,2024-12-27,CUST-1118,PLN-103,AGT-07,Month-To-Month,47,0.15,Credit Card,No,1,No,,Active
+SUB-20839,2025-05-04,CUST-1130,PLN-103,AGT-10,Month-To-Month,27,0.1,Electronic Check,No,1,No,,Active
+SUB-20840,2024-10-06,CUST-1211,PLN-104,AGT-01,One Year,6,0,ACH,No,1,No,,Active
+SUB-20841,2024-07-06,CUST-1148,PLN-102,AGT-08,Month-To-Month,57,0.15,Credit Card,No,1,No,,Active
+SUB-20842,2025-07-06,CUST-1141,PLN-104,AGT-05,One Year,19,0.15,ACH,No,2,No,,Active
+SUB-20843,2025-01-16,CUST-1302,PLN-102,AGT-06,One Year,58,0.1,ACH,Yes,2,No,,Active
+SUB-20844,2024-11-10,CUST-1253,PLN-103,AGT-06,Month-To-Month,2,0.25,Electronic Check,No,2,No,,Active
+SUB-20845,2024-03-28,CUST-1142,PLN-106,AGT-10,Month-To-Month,22,0.1,Electronic Check,No,2,No,,Active
+SUB-20846,2024-04-06,CUST-1310,PLN-102,AGT-01,Month-To-Month,23,0.25,Credit Card,No,3,No,,Active
+SUB-20847,2024-08-12,CUST-1277,PLN-102,AGT-03,Two Year,57,0.05,Corporate Card,Yes,0,No,,Active
+SUB-20848,2025-07-26,CUST-1069,PLN-101,AGT-15,Month-To-Month,31,0.1,Corporate Card,No,2,No,,Active
+SUB-20849,2024-11-02,CUST-1187,PLN-101,AGT-07,Two Year,26,0.05,Corporate Card,Yes,3,No,,Active
+SUB-20850,2025-06-04,CUST-1185,PLN-106,AGT-12,Two Year,6,0.25,Credit Card,No,2,No,,Active
+SUB-20851,2024-05-24,CUST-1040,PLN-102,AGT-02,Two Year,38,0.05,Corporate Card,No,0,No,,Active
+SUB-20852,2024-09-24,CUST-1157,PLN-103,AGT-13,One Year,13,0.05,Credit Card,Yes,4,No,,Active
+SUB-20853,2025-03-31,CUST-1264,PLN-104,AGT-03,Month-To-Month,46,0,Mailed Check,Yes,2,No,,Active
+SUB-20854,2025-11-13,CUST-1019,PLN-104,AGT-13,Month-To-Month,44,0.15,Corporate Card,No,0,No,,Active
+SUB-20855,2024-04-16,CUST-1301,PLN-101,AGT-05,Month-To-Month,29,0,Credit Card,No,3,Yes,2024-07-18,Poor Support Experience
+SUB-20856,2025-05-13,CUST-1036,PLN-101,AGT-02,One Year,,0.1,Electronic Check,No,1,Yes,2024-04-06,Service Outages
+SUB-20857,2025-04-26,CUST-1337,PLN-106,AGT-02,Two Year,,0.05,Corporate Card,No,1,No,,Active
+SUB-20858,2024-04-18,CUST-1028,PLN-102,AGT-02,Two Year,49,0,Mailed Check,No,1,No,,Active
+SUB-20859,2024-03-24,CUST-1300,PLN-105,AGT-11,Month-To-Month,11,0,Credit Card,Yes,2,Yes,2024-07-26,Competitor Offer
+SUB-20860,2025-01-19,CUST-1121,PLN-106,AGT-09,One Year,24,0,Corporate Card,Yes,1,No,,Active
+SUB-20861,2024-09-16,CUST-1125,PLN-103,AGT-10,Month-To-Month,52,0.25,Mailed Check,No,0,Yes,2025-08-11,Competitor Offer
+SUB-20862,2024-11-22,CUST-1169,PLN-105,AGT-06,Month-To-Month,30,0.2,Electronic Check,Yes,3,Yes,,Competitor Offer
+SUB-20863,2025-03-19,CUST-1055,PLN-101,AGT-11,Month-To-Month,2,0,Credit Card,No,1,No,,Active
+SUB-20864,2025-02-03,CUST-1301,PLN-101,AGT-12,Month-To-Month,23,0,Credit Card,No,2,No,,Active
+SUB-20865,2024-01-13,CUST-1224,PLN-102,AGT-14,Month-To-Month,5,0.25,Credit Card,No,1,Yes,2024-02-08,Poor Support Experience
+SUB-20866,2024-11-14,CUST-1113,PLN-101,AGT-01,One Year,10,0,ACH,No,2,No,,Active
+SUB-20867,2025-10-15,CUST-1074,PLN-103,AGT-04,Two Year,29,0,Electronic Check,No,3,No,,Active
+SUB-20868,2024-08-17,CUST-1333,PLN-102,AGT-11,Two Year,49,0.1,Corporate Card,No,0,Yes,2024-12-22,High Monthly Price
+SUB-20869,2025-08-31,CUST-1235,PLN-102,AGT-02,Month-To-Month,17,0.15,Electronic Check,Yes,6,Yes,2024-03-01,Poor Support Experience
+SUB-20870,2024-10-15,CUST-1303,PLN-104,AGT-14,Month-To-Month,36,0,Electronic Check,No,2,Yes,2024-01-17,Relocation
+SUB-20871,2024-05-18,CUST-1016,PLN-102,AGT-06,One Year,41,0,Mailed Check,No,1,No,,Active
+SUB-20872,2024-02-17,CUST-1313,PLN-106,AGT-08,Month-To-Month,20,0.05,Corporate Card,Yes,2,No,,Active
+SUB-20873,2025-10-25,CUST-1139,PLN-103,AGT-05,Month-To-Month,41,0.2,Credit Card,Yes,1,Yes,2025-02-16,Relocation
+SUB-20874,2024-03-23,CUST-1174,PLN-101,AGT-04,Two Year,25,0,Electronic Check,Yes,0,No,,Active
+SUB-20875,2025-04-01,CUST-1345,PLN-106,AGT-02,Month-To-Month,27,0.05,Electronic Check,No,1,Yes,2024-08-23,Service Outages
+SUB-20876,2024-11-02,CUST-1346,PLN-101,AGT-13,Two Year,43,0.05,Credit Card,No,2,No,,Active
+SUB-20877,2025-04-06,CUST-1162,PLN-103,AGT-14,One Year,14,0.1,Corporate Card,Yes,1,No,,Active
+SUB-20878,2024-03-01,CUST-1342,PLN-106,AGT-01,Month-To-Month,45,0,Credit Card,No,1,No,,Active
+SUB-20879,2025-01-24,CUST-1150,PLN-102,AGT-10,Month-To-Month,7,0,ACH,No,2,No,,Active
+SUB-20880,2024-12-17,CUST-1326,PLN-102,AGT-07,Two Year,31,0,ACH,Yes,1,No,,Active
+SUB-20881,2025-05-22,CUST-1060,PLN-103,AGT-10,Two Year,37,0.05,Electronic Check,Yes,0,Yes,,Competitor Offer
+SUB-20882,2025-11-29,CUST-1087,PLN-105,AGT-02,Two Year,2,0.15,Electronic Check,No,3,No,,Active
+SUB-20883,2025-10-02,CUST-1271,PLN-105,AGT-04,Two Year,52,0,Credit Card,No,2,Yes,2024-09-04,Poor Support Experience
+SUB-20884,2025-07-03,CUST-1064,PLN-101,AGT-04,Month-To-Month,29,0,Electronic Check,Yes,1,Yes,2025-02-06,Relocation
+SUB-20885,2024-07-28,CUST-1267,PLN-105,AGT-07,Month-To-Month,37,0,Credit Card,No,1,Yes,2024-05-06,Relocation
+SUB-20886,2024-01-26,CUST-1040,PLN-106,AGT-14,Month-To-Month,44,0.05,Electronic Check,No,2,Yes,2025-04-06,Competitor Offer
+SUB-20887,2024-01-27,CUST-1321,PLN-103,AGT-04,One Year,59,0.1,Credit Card,No,1,No,,Active
+SUB-20888,2024-10-05,CUST-1129,PLN-105,AGT-11,Month-To-Month,42,0.15,Credit Card,Yes,3,No,,Active
+SUB-20889,2024-12-17,CUST-1350,PLN-105,AGT-11,Two Year,18,0.1,Credit Card,Yes,1,No,,Active
+SUB-20890,2024-07-08,CUST-1005,PLN-101,AGT-14,Month-To-Month,52,0,Mailed Check,No,0,No,,Active
+SUB-20891,2024-06-27,CUST-1231,PLN-104,AGT-12,Two Year,42,0,ACH,No,3,No,,Active
+SUB-20892,2024-12-06,CUST-1208,PLN-105,AGT-13,One Year,23,0,Credit Card,No,3,No,,Active
+SUB-20893,2025-03-18,CUST-1153,PLN-104,AGT-09,Month-To-Month,2,0.1,Electronic Check,No,1,No,,Active
+SUB-20894,2024-01-11,CUST-1250,PLN-101,AGT-11,Month-To-Month,32,0,Electronic Check,No,3,Yes,2025-08-28,Poor Support Experience
+SUB-20895,2025-11-16,CUST-1239,PLN-105,AGT-10,One Year,52,0,Corporate Card,No,1,No,,Active
+SUB-20896,2025-01-24,CUST-1225,PLN-104,AGT-13,One Year,7,0.15,ACH,No,2,No,,Active
+SUB-20897,2024-06-22,CUST-1026,PLN-103,AGT-15,Month-To-Month,49,0.25,Electronic Check,Yes,1,No,,Active
+SUB-20898,2025-06-12,CUST-1125,PLN-101,AGT-02,Month-To-Month,4,0.05,ACH,No,3,Yes,2024-07-12,Poor Support Experience
+SUB-20899,2024-10-22,CUST-1206,PLN-104,AGT-12,Two Year,54,0.2,Credit Card,Yes,2,No,,Active
+SUB-20900,2025-07-02,CUST-1156,PLN-106,AGT-11,Month-To-Month,27,0.15,Electronic Check,No,4,Yes,2025-01-13,Competitor Offer
+SUB-20901,2024-01-12,CUST-1045,PLN-101,AGT-03,Two Year,18,0.05,Electronic Check,Yes,0,No,,Active
+SUB-20902,2024-01-23,CUST-1349,PLN-104,AGT-14,Month-To-Month,7,0.1,ACH,No,0,No,,Active
+SUB-20903,2024-01-23,CUST-1106,PLN-104,AGT-03,One Year,45,0,ACH,Yes,1,No,,Active
+SUB-20904,2025-09-27,CUST-1344,PLN-101,AGT-06,One Year,10,0.2,Mailed Check,Yes,6,No,,Active
+SUB-20905,2025-01-19,CUST-1085,PLN-104,AGT-04,Month-To-Month,56,0.15,Electronic Check,No,3,No,,Active
+SUB-20906,2024-09-16,CUST-1203,PLN-103,AGT-14,Month-To-Month,51,0.1,Mailed Check,No,1,Yes,2025-08-11,High Monthly Price
+SUB-20907,2024-12-10,CUST-1153,PLN-105,AGT-13,Month-To-Month,8,0.1,Credit Card,Yes,1,Yes,2025-01-28,Relocation
+SUB-20908,2025-07-30,CUST-1275,PLN-104,AGT-06,One Year,2,0.25,Corporate Card,Yes,2,No,,Active
+SUB-20909,2025-09-22,CUST-1297,PLN-105,AGT-15,One Year,39,0,Credit Card,Yes,2,No,,Active
+SUB-20910,2024-07-28,CUST-1238,PLN-102,AGT-04,Month-To-Month,48,0,ACH,No,1,Yes,2025-09-08,Poor Support Experience
+SUB-20911,2024-02-12,CUST-1233,PLN-101,AGT-06,Month-To-Month,9,0,Mailed Check,No,4,No,,Active
+SUB-20912,2025-06-14,CUST-1318,PLN-106,AGT-02,One Year,60,0.15,ACH,Yes,1,No,,Active
+SUB-20913,2025-08-23,CUST-1273,PLN-105,AGT-12,One Year,3,0.1,Mailed Check,Yes,2,Yes,2025-08-16,Service Outages
+SUB-20914,2025-01-22,CUST-1110,PLN-102,AGT-15,Two Year,53,0,Mailed Check,Yes,1,No,,Active
+SUB-20915,2025-06-10,CUST-1259,PLN-102,AGT-09,Two Year,29,0.2,ACH,Yes,3,No,,Active
+SUB-20916,2025-05-19,CUST-1223,PLN-101,AGT-01,Month-To-Month,18,0.2,ACH,Yes,1,No,,Active
+SUB-20917,2025-10-11,CUST-1104,PLN-105,AGT-05,Month-To-Month,39,0.1,Mailed Check,No,2,Yes,2025-11-01,Poor Support Experience
+SUB-20918,2024-03-21,CUST-1073,PLN-105,AGT-06,Month-To-Month,10,0.1,Corporate Card,No,1,No,,Active
+SUB-20919,2024-09-01,CUST-1110,PLN-106,AGT-06,Two Year,,0.05,ACH,No,3,Yes,2025-08-18,High Monthly Price
+SUB-20920,2024-06-28,CUST-1212,PLN-103,AGT-13,Month-To-Month,21,0.05,ACH,No,2,No,,Active
+SUB-20921,2024-08-14,CUST-1053,PLN-104,AGT-11,Two Year,52,0.2,Corporate Card,No,0,No,,Active
+SUB-20922,2024-03-12,CUST-1114,PLN-104,AGT-08,Month-To-Month,27,0.05,ACH,No,2,Yes,2024-02-13,Poor Support Experience
+SUB-20923,2024-10-08,CUST-1298,PLN-105,AGT-05,Two Year,53,0.1,Electronic Check,No,2,No,,Active
+SUB-20924,2025-10-14,CUST-1017,PLN-104,AGT-13,One Year,37,0,Electronic Check,Yes,1,No,,Active
+SUB-20925,2024-12-29,CUST-1140,PLN-104,AGT-13,Two Year,32,0,Corporate Card,Yes,3,Yes,2024-06-23,Poor Support Experience
+SUB-20926,2024-10-19,CUST-1152,PLN-105,AGT-03,Two Year,53,0.1,Electronic Check,No,1,No,,Active
+SUB-20927,2024-12-11,CUST-1172,PLN-101,AGT-13,Month-To-Month,14,0,Electronic Check,No,2,Yes,2024-11-20,Relocation
+SUB-20928,2024-03-17,CUST-1146,PLN-103,AGT-08,Month-To-Month,42,0.15,ACH,Yes,2,Yes,2025-05-23,Relocation
+SUB-20929,2025-02-27,CUST-1340,PLN-104,AGT-06,Two Year,11,0,Mailed Check,Yes,2,No,,Active
+SUB-20930,2024-06-28,CUST-1177,PLN-106,AGT-04,Two Year,3,0.05,Electronic Check,No,2,No,,Active
+SUB-20931,2024-01-12,CUST-1291,PLN-102,AGT-14,Month-To-Month,6,0.15,Credit Card,Yes,2,No,,Active
+SUB-20932,2024-02-09,CUST-1202,PLN-101,AGT-03,Two Year,55,0,Credit Card,Yes,1,No,,Active
+SUB-20933,2025-12-01,CUST-1182,PLN-103,AGT-14,Two Year,60,0.15,Electronic Check,Yes,1,No,,Active
+SUB-20934,2024-05-03,CUST-1152,PLN-105,AGT-09,Two Year,47,0,Mailed Check,No,1,Yes,2024-07-15,Service Outages
+SUB-20935,2025-02-08,CUST-1298,PLN-104,AGT-04,Month-To-Month,34,0.1,Corporate Card,No,1,No,,Active
+SUB-20936,2025-01-12,CUST-1148,PLN-103,AGT-05,Two Year,53,0.25,Electronic Check,No,2,No,,Active
+SUB-20937,2025-06-26,CUST-1280,PLN-102,AGT-11,Month-To-Month,50,0.05,Corporate Card,No,2,No,,Active
+SUB-20938,2025-04-12,CUST-1011,PLN-102,AGT-05,One Year,5,0,Credit Card,No,2,No,,Active
+SUB-20939,2025-09-05,CUST-1196,PLN-105,AGT-03,Two Year,44,0,Credit Card,No,0,No,,Active
+SUB-20940,2024-04-19,CUST-1001,PLN-106,AGT-02,Month-To-Month,58,0,Electronic Check,No,2,No,,Active
+SUB-20941,2024-10-01,CUST-1210,PLN-103,AGT-05,One Year,47,0,Credit Card,No,5,No,,Active
+SUB-20942,2024-10-04,CUST-1010,PLN-102,AGT-03,Month-To-Month,4,0.25,Credit Card,No,1,Yes,2025-09-16,Competitor Offer
+SUB-20943,2025-07-24,CUST-1111,PLN-102,AGT-12,One Year,44,0,Credit Card,Yes,2,No,,Active
+SUB-20944,2025-05-24,CUST-1221,PLN-102,AGT-06,Month-To-Month,47,0.05,Mailed Check,No,1,No,,Active
+SUB-20945,2024-02-03,CUST-1216,PLN-104,AGT-10,One Year,21,0,ACH,Yes,2,No,,Active
+SUB-20946,2024-02-14,CUST-1207,PLN-101,AGT-14,Month-To-Month,52,0.15,Electronic Check,No,1,No,,Active
+SUB-20947,2024-07-23,CUST-1038,PLN-106,AGT-07,One Year,5,0.1,Mailed Check,No,3,No,,Active
+SUB-20948,2025-04-04,CUST-1100,PLN-106,AGT-11,One Year,1,0,Credit Card,No,3,No,,Active
+SUB-20949,2025-11-29,CUST-1069,PLN-105,AGT-09,Month-To-Month,41,0.1,Electronic Check,No,3,No,,Active
+SUB-20950,2024-08-09,CUST-1291,PLN-102,AGT-01,Two Year,15,0.05,Electronic Check,Yes,2,Yes,2024-12-26,Competitor Offer
+SUB-20951,2024-04-11,CUST-1321,PLN-106,AGT-14,Month-To-Month,39,0,Credit Card,No,2,Yes,2025-12-02,Poor Support Experience
+SUB-20952,2024-06-29,CUST-1278,PLN-105,AGT-05,Month-To-Month,50,0.1,Mailed Check,No,0,No,,Active
+SUB-20953,2024-12-23,CUST-1251,PLN-103,AGT-02,Month-To-Month,40,0.05,Electronic Check,Yes,1,No,,Active
+SUB-20954,2024-10-11,CUST-1336,PLN-104,AGT-07,Month-To-Month,,0,Credit Card,No,0,No,,Active
+SUB-20955,2024-02-08,CUST-1118,PLN-104,AGT-08,Two Year,10,0,Electronic Check,Yes,1,No,,Active
+SUB-20956,2025-01-08,CUST-1046,PLN-102,AGT-11,One Year,2,0.05,Electronic Check,No,2,No,,Active
+SUB-20957,2024-05-05,CUST-1109,PLN-102,AGT-13,Month-To-Month,1,0.05,ACH,No,4,No,,Active
+SUB-20958,2024-02-21,CUST-1268,PLN-105,AGT-14,One Year,45,0.15,ACH,Yes,2,No,,Active
+SUB-20959,2024-11-30,CUST-1024,PLN-106,AGT-09,One Year,50,0.15,Credit Card,No,2,No,,Active
+SUB-20960,2025-03-25,CUST-1326,PLN-105,AGT-03,Month-To-Month,46,0,ACH,Yes,1,Yes,2024-05-13,Service Outages
+SUB-20961,2025-01-22,CUST-1182,PLN-102,AGT-12,One Year,1,0,Electronic Check,No,1,No,,Active
+SUB-20962,2024-06-16,CUST-1093,PLN-105,AGT-06,Month-To-Month,20,0,Mailed Check,No,0,No,,Active
+SUB-20963,2025-04-02,CUST-1262,PLN-103,AGT-10,One Year,36,0.05,Electronic Check,No,1,No,,Active
+SUB-20964,2024-08-20,CUST-1256,PLN-103,AGT-11,Month-To-Month,5,0,Electronic Check,Yes,2,No,,Active
+SUB-20965,2025-02-25,CUST-1255,PLN-104,AGT-05,Two Year,56,0,ACH,No,2,No,,Active
+SUB-20966,2024-11-22,CUST-1210,PLN-102,AGT-12,One Year,43,0.15,Electronic Check,No,3,No,,Active
+SUB-20967,2025-05-19,CUST-1123,PLN-106,AGT-12,Month-To-Month,24,0,Corporate Card,Yes,3,No,,Active
+SUB-20968,2024-12-19,CUST-1330,PLN-101,AGT-02,One Year,22,0,Credit Card,No,4,No,,Active
+SUB-20969,2025-08-23,CUST-1185,PLN-103,AGT-06,One Year,34,0,Corporate Card,No,0,No,,Active
+SUB-20970,2024-11-19,CUST-1305,PLN-103,AGT-10,One Year,48,0.05,ACH,Yes,2,No,,Active
+SUB-20971,2025-07-18,CUST-1240,PLN-103,AGT-11,One Year,48,0,Mailed Check,No,0,No,,Active
+SUB-20972,2025-08-29,CUST-1134,PLN-106,AGT-10,Month-To-Month,32,0,Corporate Card,Yes,0,Yes,2024-12-20,Service Outages
+SUB-20973,2024-05-23,CUST-1192,PLN-103,AGT-01,One Year,45,0,Electronic Check,No,1,No,,Active
+SUB-20974,2025-06-26,CUST-1060,PLN-106,AGT-11,Month-To-Month,29,0.2,Credit Card,No,1,No,,Active
+SUB-20975,2025-04-01,CUST-1137,PLN-102,AGT-09,One Year,21,0.05,Credit Card,Yes,3,No,,Active
+SUB-20976,2025-09-04,CUST-1028,PLN-102,AGT-04,Month-To-Month,56,0,Credit Card,No,1,Yes,2025-05-20,Service Outages
+SUB-20977,2024-05-01,CUST-1205,PLN-105,AGT-13,Month-To-Month,27,0.05,Electronic Check,No,0,Yes,2024-09-14,Poor Support Experience
+SUB-20978,2025-03-31,CUST-1287,PLN-105,AGT-14,Month-To-Month,54,0.05,Corporate Card,Yes,2,No,,Active
+SUB-20979,2024-07-08,CUST-1336,PLN-105,AGT-11,One Year,41,0,Electronic Check,No,0,No,,Active
+SUB-20980,2024-10-17,CUST-1127,PLN-101,AGT-15,Month-To-Month,57,0.15,Corporate Card,No,2,No,,Active
+SUB-20981,2024-07-25,CUST-1197,PLN-101,AGT-10,Month-To-Month,5,0,Credit Card,Yes,2,Yes,2025-04-27,Competitor Offer
+SUB-20982,2025-06-03,CUST-1060,PLN-102,AGT-05,Month-To-Month,32,0,Electronic Check,Yes,2,No,,Active
+SUB-20983,2024-12-12,CUST-1337,PLN-102,AGT-08,One Year,20,0,Electronic Check,No,1,No,,Active
+SUB-20984,2024-12-07,CUST-1078,PLN-105,AGT-06,One Year,25,0.25,ACH,No,2,No,,Active
+SUB-20985,2025-03-14,CUST-1277,PLN-101,AGT-04,Month-To-Month,8,0.15,Credit Card,No,0,No,,Active
+SUB-20986,2024-02-17,CUST-1086,PLN-103,AGT-11,Month-To-Month,32,0.2,Corporate Card,No,1,Yes,2025-09-15,Relocation
+SUB-20987,2024-10-15,CUST-1262,PLN-103,AGT-06,Two Year,39,0.1,ACH,Yes,2,No,,Active
+SUB-20988,2024-02-11,CUST-1303,PLN-102,AGT-05,Two Year,33,0,ACH,Yes,1,No,,Active
+SUB-20989,2024-10-14,CUST-1043,PLN-102,AGT-07,Month-To-Month,20,0,ACH,No,2,No,,Active
+SUB-20990,2024-01-04,CUST-1298,PLN-106,AGT-02,Two Year,26,0,Electronic Check,No,1,No,,Active
+SUB-20991,2025-08-30,CUST-1313,PLN-106,AGT-06,Month-To-Month,38,0,Mailed Check,No,3,No,,Active
+SUB-20992,2025-04-13,CUST-1070,PLN-104,AGT-04,Month-To-Month,55,0,Electronic Check,Yes,6,No,,Active
+SUB-20993,2025-09-30,CUST-1022,PLN-106,AGT-05,One Year,13,0.05,Mailed Check,No,3,No,,Active
+SUB-20994,2025-01-15,CUST-1105,PLN-103,AGT-06,One Year,58,0,Credit Card,Yes,2,No,,Active
+SUB-20995,2025-11-30,CUST-1053,PLN-106,AGT-06,Two Year,38,0,Mailed Check,No,1,No,,Active
+SUB-20996,2025-01-01,CUST-1064,PLN-102,AGT-12,One Year,52,0.15,ACH,No,1,No,,Active
+SUB-20997,2025-12-23,CUST-1261,PLN-105,AGT-15,Month-To-Month,2,0,Credit Card,No,0,No,,Active
+SUB-20998,2024-05-27,CUST-1037,PLN-103,AGT-11,Month-To-Month,53,0,Electronic Check,No,1,No,,Active
+SUB-20999,2025-12-14,CUST-1159,PLN-104,AGT-09,Month-To-Month,33,0.1,Credit Card,No,2,No,,Active
+SUB-21000,2024-07-12,CUST-1308,PLN-106,AGT-05,One Year,6,0.1,Credit Card,No,0,Yes,2024-11-15,Competitor Offer

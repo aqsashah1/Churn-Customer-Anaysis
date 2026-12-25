@@ -1,0 +1,351 @@
+Customer_ID,Customer_Name,Gender,Age,Segment,Region,State,City,Signup_Date
+CUST-1001,Mary Miller,Male,31,Family,South,TX,Dallas,2022-04-15
+CUST-1002,Mark Harris,Male,67,Individual,Northeast,NY,New York,2024-04-05
+CUST-1003,Susan Wilson,Female,52,Individual,Midwest,IL,Chicago,2023-10-21
+CUST-1004,Ashley Lee,Male,57,Small Business,South,FL,Miami,2022-02-22
+CUST-1005,Donald Martin,Male,56,Family,Northeast,NY,New York,2022-09-10
+CUST-1006,Jennifer Gonzalez,Male,48,Individual,South,TX,Houston,2021-12-31
+CUST-1007,Donald Williams,Female,38,Individual,West,CA,San Francisco,2023-04-12
+CUST-1008,Susan Ramirez,Male,31,Individual,Midwest,IL,Chicago,2021-12-22
+CUST-1009,Paul Sanchez,Female,70,Individual,West,CA,San Francisco,2022-11-08
+CUST-1010,Linda Smith,Female,33,Small Business,Northeast,NY,New York,2022-01-05
+CUST-1011,Linda Thomas,Female,22,Small Business,South,TX,Houston,2024-02-18
+CUST-1012,Daniel Johnson,Male,42,Family,Northeast,PA,Philadelphia,2024-08-29
+CUST-1013,Kenneth Sanchez,Male,67,Family,Northeast,PA,Philadelphia,2021-04-10
+CUST-1014,John Martin,Female,48,Individual,Midwest,OH,Columbus,2024-04-30
+CUST-1015,Sarah Clark,Male,44,Individual,Northeast,MA,Boston,2024-11-05
+CUST-1016,Elizabeth Lee,Female,23,Family,West,CA,Los Angeles,2024-12-13
+CUST-1017,Jessica Robinson,Male,25,Individual,West,AZ,Phoenix,2023-12-14
+CUST-1018,Daniel Martinez,Male,55,Individual,West,CA,San Francisco,2021-08-21
+CUST-1019,Kimberly Robinson,Male,66,Family,West,AZ,Phoenix,2021-12-10
+CUST-1020,Michael Thompson,Male,34,Family,South,GA,Atlanta,2023-03-27
+CUST-1021,James Thomas,Male,57,Small Business,South,TX,Houston,2022-03-15
+CUST-1022,Patricia Jones,Female,64,Individual,West,WA,Seattle,2024-10-10
+CUST-1023,Emily Garcia,Female,23,Small Business,South,TX,Dallas,2022-04-15
+CUST-1024,Elizabeth Harris,Male,42,Family,South,TX,Dallas,2023-05-23
+CUST-1025,Karen Williams,Female,45,Individual,West,CA,San Francisco,2024-10-23
+CUST-1026,Donna Harris,Male,21,Individual,West,CA,San Francisco,2022-07-02
+CUST-1027,Kimberly White,Female,45,Individual,West,AZ,Phoenix,2023-05-16
+CUST-1028,Patricia Martinez,Male,66,Family,West,CO,Denver,2021-08-15
+CUST-1029,Kenneth Smith,Female,38,Family,Northeast,PA,Philadelphia,2022-07-29
+CUST-1030,Michelle Clark,Male,72,Individual,Midwest,OH,Columbus,2022-02-10
+CUST-1031,Matthew Harris,Male,24,Family,South,GA,Atlanta,2022-03-27
+CUST-1032,Jessica Lopez,Male,37,Individual,South,TX,Houston,2021-10-13
+CUST-1033,Barbara Robinson,Male,69,Individual,West,WA,Seattle,2022-05-30
+CUST-1034,Richard Ramirez,Female,71,Small Business,South,GA,Atlanta,2022-06-16
+CUST-1035,Joseph Davis,Male,28,Individual,West,CA,San Francisco,2022-09-07
+CUST-1036,Paul Davis,Female,24,Individual,West,CA,San Francisco,2024-03-26
+CUST-1037,Robert Lee,Male,38,Individual,Midwest,IL,Chicago,2023-08-30
+CUST-1038,Joshua Smith,Female,37,Small Business,West,CA,Los Angeles,2024-10-07
+CUST-1039,Daniel Johnson,Female,61,Small Business,West,CA,Los Angeles,2024-10-21
+CUST-1040,Robert Thomas,Male,44,Individual,West,CO,Denver,2024-07-31
+CUST-1041,James Anderson,Male,71,Individual,Northeast,NY,New York,2021-10-30
+CUST-1042,Emily Anderson,Male,67,Individual,Northeast,PA,Philadelphia,2022-12-24
+CUST-1043,Steven Smith,Male,43,Individual,West,WA,Seattle,2021-07-17
+CUST-1044,Patricia Martin,Male,30,Individual,South,FL,Miami,2021-02-10
+CUST-1045,Robert Sanchez,Female,54,Individual,Midwest,IL,Chicago,2023-08-10
+CUST-1046,Jennifer White,Male,53,Individual,Northeast,PA,Philadelphia,2022-05-06
+CUST-1047,Michelle Anderson,Male,51,Family,Northeast,PA,Philadelphia,2022-07-26
+CUST-1048,Carol Gonzalez,Male,29,Individual,Northeast,NY,New York,2022-01-21
+CUST-1049,Nancy Taylor,Female,66,Family,South,TX,Dallas,2024-09-05
+CUST-1050,Patricia Perez,Male,56,Family,South,GA,Atlanta,2022-01-30
+CUST-1051,Emily Garcia,Female,29,Individual,Northeast,MA,Boston,2024-09-01
+CUST-1052,Ashley Moore,Female,43,Family,Northeast,NY,New York,2021-12-23
+CUST-1053,Andrew Wilson,Female,39,Individual,West,CA,Los Angeles,2021-03-09
+CUST-1054,Matthew Moore,Male,36,Small Business,West,CO,Denver,2022-09-07
+CUST-1055,Lisa Brown,Female,31,Individual,Northeast,MA,Boston,2022-09-24
+CUST-1056,Karen Rodriguez,Female,44,Individual,South,GA,Atlanta,2024-07-20
+CUST-1057,Donna Johnson,Female,44,Individual,Midwest,IL,Chicago,2021-04-12
+CUST-1058,Joseph Jones,Male,64,Family,South,TX,Dallas,2023-03-16
+CUST-1059,Kenneth Lewis,Female,48,Small Business,West,CA,Los Angeles,2023-12-28
+CUST-1060,Matthew Lewis,Female,43,Individual,West,CA,Los Angeles,2021-01-30
+CUST-1061,Andrew Smith,Female,24,Individual,South,TX,Houston,2024-03-23
+CUST-1062,Paul Gonzalez,Female,75,Family,West,CO,Denver,2024-02-22
+CUST-1063,David Taylor,Male,75,Family,West,CA,Los Angeles,2021-03-14
+CUST-1064,Betty Thompson,Female,30,Family,South,FL,Miami,2023-03-25
+CUST-1065,Betty Johnson,Female,48,Family,Midwest,OH,Columbus,2024-03-14
+CUST-1066,John Hernandez,Male,38,Individual,West,AZ,Phoenix,2022-12-12
+CUST-1067,Sarah Perez,Male,68,Individual,South,TX,Houston,2021-04-18
+CUST-1068,Daniel Clark,Female,58,Individual,Northeast,MA,Boston,2022-04-01
+CUST-1069,Michael Lewis,Female,56,Family,West,CO,Denver,2022-03-16
+CUST-1070,Sandra Hernandez,Male,27,Small Business,West,WA,Seattle,2021-07-04
+CUST-1071,Elizabeth White,Male,62,Individual,South,FL,Miami,2023-07-07
+CUST-1072,Paul Davis,Female,71,Individual,South,TX,Dallas,2023-11-15
+CUST-1073,James Rodriguez,Female,48,Individual,South,FL,Miami,2022-06-07
+CUST-1074,Mark Ramirez,Male,36,Individual,Midwest,OH,Columbus,2021-06-27
+CUST-1075,Carol Garcia,Female,74,Family,West,CA,Los Angeles,2022-05-28
+CUST-1076,Ashley Jackson,Male,33,Family,Midwest,IL,Chicago,2022-03-13
+CUST-1077,Michael Ramirez,Male,30,Individual,South,TX,Houston,2022-11-20
+CUST-1078,David Sanchez,Female,74,Individual,Northeast,PA,Philadelphia,2021-08-08
+CUST-1079,Donald Smith,Female,76,Family,South,FL,Miami,2021-05-07
+CUST-1080,James Miller,Male,66,Family,Northeast,NY,New York,2021-04-14
+CUST-1081,Nancy Martinez,Male,44,Small Business,South,TX,Houston,2024-03-21
+CUST-1082,Sarah Wilson,Female,65,Family,South,FL,Miami,2023-08-18
+CUST-1083,Joseph Lee,Male,69,Family,Northeast,MA,Boston,2022-07-03
+CUST-1084,Donald Brown,Male,67,Family,West,CO,Denver,2024-02-21
+CUST-1085,Susan Perez,Female,70,Family,South,GA,Atlanta,2023-06-06
+CUST-1086,Daniel Martin,Female,45,Small Business,South,GA,Atlanta,2024-02-16
+CUST-1087,Joshua Jackson,Male,36,Individual,West,CA,Los Angeles,2023-12-26
+CUST-1088,Mary Thompson,Male,42,Individual,South,TX,Dallas,2024-02-10
+CUST-1089,Betty Lewis,Female,34,Individual,South,GA,Atlanta,2024-10-07
+CUST-1090,Susan Smith,Female,47,Individual,Northeast,MA,Boston,2023-04-12
+CUST-1091,Barbara Rodriguez,Female,41,Family,West,AZ,Phoenix,2021-07-02
+CUST-1092,John Jones,Male,38,Individual,West,CA,Los Angeles,2023-12-18
+CUST-1093,Joshua Martin,Male,71,Small Business,Midwest,OH,Columbus,2024-12-19
+CUST-1094,Steven Johnson,Male,35,Individual,South,TX,Dallas,2022-09-16
+CUST-1095,Kimberly Moore,Male,60,Small Business,Midwest,OH,Columbus,2024-12-03
+CUST-1096,Kimberly Ramirez,Male,42,Family,Northeast,PA,Philadelphia,2024-09-16
+CUST-1097,Susan Miller,Male,74,Family,West,CA,San Francisco,2021-01-18
+CUST-1098,Karen Miller,Female,47,Individual,South,GA,Atlanta,2022-02-28
+CUST-1099,Elizabeth Clark,Male,32,Family,Midwest,OH,Columbus,2024-04-17
+CUST-1100,Susan Thompson,Male,57,Individual,West,CA,Los Angeles,2022-10-26
+CUST-1101,John Lee,Female,34,Family,Midwest,IL,Chicago,2022-07-06
+CUST-1102,Susan White,Male,33,Small Business,West,AZ,Phoenix,2024-09-05
+CUST-1103,Karen Lopez,Male,49,Individual,Midwest,OH,Columbus,2024-10-10
+CUST-1104,Christopher Wilson,Female,24,Family,West,CO,Denver,2023-09-20
+CUST-1105,Betty Williams,Male,76,Family,West,CA,Los Angeles,2022-08-29
+CUST-1106,Daniel Sanchez,Female,61,Individual,West,CA,Los Angeles,2023-05-01
+CUST-1107,Sandra Thompson,Male,29,Family,West,WA,Seattle,2023-09-25
+CUST-1108,Steven Wilson,Female,33,Family,West,CA,Los Angeles,2022-04-22
+CUST-1109,Sarah Davis,Male,28,Individual,West,CA,Los Angeles,2021-10-01
+CUST-1110,Susan Rodriguez,Male,36,Family,Northeast,NY,New York,2023-06-27
+CUST-1111,Carol Lee,Female,72,Family,Midwest,OH,Columbus,2022-03-27
+CUST-1112,Jessica Smith,Male,32,Individual,South,GA,Atlanta,2023-11-22
+CUST-1113,Joshua Davis,Male,35,Family,South,TX,Houston,2023-07-05
+CUST-1114,Jessica Harris,Male,35,Family,Northeast,PA,Philadelphia,2022-12-24
+CUST-1115,Carol Lopez,Female,71,Individual,Northeast,PA,Philadelphia,2023-04-26
+CUST-1116,Joseph Thompson,Male,68,Individual,West,CO,Denver,2023-06-04
+CUST-1117,Joseph Harris,Male,40,Family,West,CO,Denver,2022-04-14
+CUST-1118,Lisa Martinez,Female,28,Individual,Northeast,NY,New York,2022-02-27
+CUST-1119,Donna Martin,Male,63,Family,West,CO,Denver,2022-04-06
+CUST-1120,Steven Williams,Male,28,Individual,West,CA,Los Angeles,2021-06-10
+CUST-1121,Betty Lee,Female,35,Family,West,CA,San Francisco,2021-03-31
+CUST-1122,Richard Robinson,Female,54,Individual,South,TX,Houston,2021-09-12
+CUST-1123,Lisa Moore,Female,27,Individual,South,TX,Houston,2023-08-16
+CUST-1124,David White,Female,70,Family,Northeast,MA,Boston,2022-12-28
+CUST-1125,Jessica Taylor,Female,73,Individual,South,GA,Atlanta,2024-06-26
+CUST-1126,Betty Martin,Female,32,Family,Northeast,NY,New York,2021-08-14
+CUST-1127,Joshua Ramirez,Male,28,Individual,Northeast,PA,Philadelphia,2021-11-10
+CUST-1128,Susan Brown,Female,29,Individual,West,CA,San Francisco,2023-03-08
+CUST-1129,Joseph Jackson,Male,64,Family,South,GA,Atlanta,2024-03-17
+CUST-1130,Mark Martin,Male,46,Small Business,West,AZ,Phoenix,2024-04-20
+CUST-1131,Elizabeth Jackson,Male,40,Individual,West,CO,Denver,2021-04-07
+CUST-1132,Matthew Robinson,Male,67,Individual,South,TX,Houston,2023-08-01
+CUST-1133,Kimberly Ramirez,Female,63,Family,West,CA,Los Angeles,2022-02-19
+CUST-1134,Elizabeth Martinez,Male,48,Small Business,West,AZ,Phoenix,2024-07-24
+CUST-1135,Mary White,Male,50,Small Business,Northeast,PA,Philadelphia,2022-02-04
+CUST-1136,Mary Miller,Female,24,Family,Northeast,MA,Boston,2024-09-07
+CUST-1137,Michael Martinez,Female,25,Small Business,West,WA,Seattle,2023-08-13
+CUST-1138,John Hernandez,Female,35,Family,South,TX,Houston,2022-12-13
+CUST-1139,Lisa Gonzalez,Female,66,Individual,West,CO,Denver,2021-05-19
+CUST-1140,Michelle Davis,Male,63,Small Business,West,CA,San Francisco,2024-11-09
+CUST-1141,Thomas Perez,Male,27,Individual,Midwest,IL,Chicago,2021-01-17
+CUST-1142,William Lopez,Male,34,Individual,West,CO,Denver,2024-09-07
+CUST-1143,Betty Clark,Male,41,Individual,South,GA,Atlanta,2022-08-24
+CUST-1144,Steven Moore,Male,71,Small Business,South,TX,Dallas,2022-09-01
+CUST-1145,Carol Anderson,Male,62,Individual,South,TX,Houston,2024-05-17
+CUST-1146,Paul Garcia,Male,39,Individual,West,CA,San Francisco,2024-02-29
+CUST-1147,Jennifer Martinez,Female,55,Individual,South,GA,Atlanta,2024-12-10
+CUST-1148,Sandra Jackson,Male,60,Individual,West,CA,San Francisco,2021-06-04
+CUST-1149,James Anderson,Male,77,Family,Midwest,OH,Columbus,2022-08-13
+CUST-1150,Paul Martin,Female,21,Family,South,GA,Atlanta,2022-11-25
+CUST-1151,Anthony Clark,Male,74,Individual,West,AZ,Phoenix,2024-07-20
+CUST-1152,Andrew Clark,Female,53,Individual,South,TX,Dallas,2023-12-03
+CUST-1153,John Ramirez,Female,72,Individual,South,GA,Atlanta,2024-07-29
+CUST-1154,Susan Wilson,Female,26,Family,West,CO,Denver,2023-03-18
+CUST-1155,Matthew Anderson,Female,77,Small Business,West,AZ,Phoenix,2022-01-10
+CUST-1156,Sarah Wilson,Male,74,Family,South,FL,Miami,2023-12-07
+CUST-1157,Robert Harris,Male,23,Individual,South,TX,Dallas,2024-02-01
+CUST-1158,Ashley Jackson,Male,21,Small Business,West,CA,San Francisco,2021-05-03
+CUST-1159,William Johnson,Male,22,Individual,West,CA,San Francisco,2023-02-23
+CUST-1160,Ashley Perez,Female,63,Small Business,Midwest,OH,Columbus,2022-04-03
+CUST-1161,Christopher Lewis,Female,57,Individual,South,FL,Miami,2021-05-28
+CUST-1162,Kenneth Smith,Female,31,Small Business,West,CA,San Francisco,2024-06-18
+CUST-1163,Sandra Perez,Male,25,Individual,West,CA,Los Angeles,2024-03-25
+CUST-1164,Sarah Anderson,Female,52,Individual,West,WA,Seattle,2022-08-15
+CUST-1165,Karen Hernandez,Female,71,Individual,Midwest,IL,Chicago,2023-07-22
+CUST-1166,Jennifer Martin,Female,32,Small Business,West,WA,Seattle,2022-11-15
+CUST-1167,Anthony Clark,Female,25,Individual,Northeast,PA,Philadelphia,2024-05-13
+CUST-1168,Carol Hernandez,Female,39,Family,West,CA,San Francisco,2021-12-17
+CUST-1169,Mary Thompson,Male,32,Individual,South,FL,Miami,2022-01-22
+CUST-1170,Ashley Clark,Male,56,Small Business,West,CO,Denver,2021-10-08
+CUST-1171,Mary Harris,Female,35,Family,Northeast,PA,Philadelphia,2024-11-28
+CUST-1172,Elizabeth Miller,Male,39,Individual,West,AZ,Phoenix,2024-07-30
+CUST-1173,Ashley Rodriguez,Female,45,Individual,West,CO,Denver,2024-03-23
+CUST-1174,Sandra Brown,Male,40,Individual,South,TX,Dallas,2022-06-11
+CUST-1175,Lisa Smith,Female,47,Family,Midwest,IL,Chicago,2022-01-03
+CUST-1176,Steven White,Male,68,Individual,West,CO,Denver,2021-08-31
+CUST-1177,Jennifer Clark,Female,48,Family,West,WA,Seattle,2021-06-20
+CUST-1178,Betty Harris,Male,56,Family,Midwest,IL,Chicago,2023-10-02
+CUST-1179,Michelle Hernandez,Male,65,Individual,Northeast,PA,Philadelphia,2021-08-03
+CUST-1180,Michelle Johnson,Female,65,Individual,South,GA,Atlanta,2021-06-19
+CUST-1181,Donna White,Male,23,Individual,Midwest,IL,Chicago,2024-10-04
+CUST-1182,James Taylor,Male,49,Family,West,CO,Denver,2021-03-03
+CUST-1183,Paul Gonzalez,Male,26,Individual,Northeast,NY,New York,2024-12-06
+CUST-1184,Andrew Lopez,Male,77,Individual,Midwest,OH,Columbus,2022-05-09
+CUST-1185,Daniel Moore,Male,43,Family,Midwest,IL,Chicago,2024-07-26
+CUST-1186,William Perez,Female,56,Individual,West,CA,San Francisco,2024-06-17
+CUST-1187,Thomas Garcia,Female,57,Individual,South,TX,Houston,2023-11-01
+CUST-1188,James Harris,Male,66,Individual,West,CA,Los Angeles,2021-01-11
+CUST-1189,William Lopez,Female,64,Family,Northeast,PA,Philadelphia,2021-05-18
+CUST-1190,Richard Rodriguez,Male,58,Small Business,South,TX,Dallas,2021-06-06
+CUST-1191,Nancy Smith,Male,46,Small Business,South,GA,Atlanta,2023-08-08
+CUST-1192,Patricia Thompson,Female,59,Family,Midwest,IL,Chicago,2023-04-29
+CUST-1193,Donald Miller,Female,59,Family,West,CA,Los Angeles,2021-05-28
+CUST-1194,Joshua Lee,Male,48,Family,West,WA,Seattle,2024-06-27
+CUST-1195,Susan Rodriguez,Male,44,Individual,West,WA,Seattle,2022-09-07
+CUST-1196,Anthony Brown,Male,56,Individual,West,CA,San Francisco,2024-06-17
+CUST-1197,Susan Brown,Male,41,Family,West,CA,San Francisco,2023-12-17
+CUST-1198,Donna Davis,Female,65,Individual,South,TX,Dallas,2023-02-13
+CUST-1199,Nancy Sanchez,Male,38,Individual,West,CA,San Francisco,2024-03-24
+CUST-1200,Betty Perez,Female,53,Family,Northeast,NY,New York,2021-04-04
+CUST-1201,John Hernandez,Female,56,Individual,Northeast,PA,Philadelphia,2022-09-05
+CUST-1202,Richard Taylor,Female,44,Individual,West,WA,Seattle,2024-09-22
+CUST-1203,Anthony Robinson,Male,29,Individual,South,TX,Houston,2024-05-19
+CUST-1204,Joshua Gonzalez,Female,22,Individual,West,CO,Denver,2023-01-02
+CUST-1205,Anthony Wilson,Male,49,Small Business,South,TX,Houston,2021-05-11
+CUST-1206,Michael Jackson,Male,21,Family,South,GA,Atlanta,2023-06-27
+CUST-1207,Christopher Rodriguez,Female,44,Individual,West,WA,Seattle,2024-02-19
+CUST-1208,John Hernandez,Female,26,Small Business,South,FL,Miami,2023-03-18
+CUST-1209,Steven Garcia,Female,43,Individual,Midwest,IL,Chicago,2023-01-03
+CUST-1210,Donna Robinson,Female,23,Family,Midwest,OH,Columbus,2022-12-27
+CUST-1211,Ashley Martin,Female,48,Family,West,CO,Denver,2022-10-01
+CUST-1212,Kenneth Harris,Male,68,Individual,Midwest,IL,Chicago,2023-07-24
+CUST-1213,Donna Thompson,Male,32,Individual,West,CA,San Francisco,2023-10-05
+CUST-1214,Richard Lopez,Male,54,Individual,Midwest,OH,Columbus,2021-11-29
+CUST-1215,Emily Hernandez,Female,31,Individual,Midwest,OH,Columbus,2021-10-06
+CUST-1216,Jessica Thomas,Male,28,Individual,South,FL,Miami,2022-10-25
+CUST-1217,Anthony Martinez,Male,39,Individual,South,FL,Miami,2024-03-31
+CUST-1218,Patricia Miller,Male,60,Small Business,Northeast,PA,Philadelphia,2024-12-20
+CUST-1219,David Clark,Male,75,Family,South,TX,Dallas,2021-11-19
+CUST-1220,James Miller,Female,64,Family,Northeast,NY,New York,2024-11-27
+CUST-1221,Andrew Jones,Male,51,Individual,Midwest,IL,Chicago,2021-05-15
+CUST-1222,Thomas Moore,Female,29,Small Business,South,TX,Dallas,2024-09-16
+CUST-1223,Andrew Lee,Female,64,Family,West,WA,Seattle,2022-09-18
+CUST-1224,Lisa Smith,Male,74,Family,West,WA,Seattle,2024-11-09
+CUST-1225,Richard Davis,Female,69,Individual,Northeast,MA,Boston,2024-11-17
+CUST-1226,Lisa Brown,Male,76,Individual,Northeast,NY,New York,2022-11-08
+CUST-1227,Richard Moore,Female,46,Individual,South,TX,Dallas,2022-02-07
+CUST-1228,Michelle Jones,Male,42,Small Business,South,FL,Miami,2024-09-26
+CUST-1229,Carol Martinez,Male,39,Small Business,West,AZ,Phoenix,2023-04-07
+CUST-1230,Christopher Hernandez,Female,59,Family,Midwest,OH,Columbus,2021-11-09
+CUST-1231,Patricia Lee,Male,72,Small Business,West,CA,San Francisco,2022-10-25
+CUST-1232,Linda Smith,Male,48,Small Business,South,FL,Miami,2022-08-16
+CUST-1233,Michelle Lee,Male,47,Small Business,South,FL,Miami,2021-01-14
+CUST-1234,Sandra Garcia,Male,60,Individual,South,TX,Dallas,2021-03-01
+CUST-1235,Sandra Thomas,Male,63,Family,South,FL,Miami,2021-04-23
+CUST-1236,Sarah Smith,Female,33,Family,Midwest,IL,Chicago,2022-03-12
+CUST-1237,Mary Clark,Female,71,Individual,Northeast,NY,New York,2023-03-22
+CUST-1238,Sarah Harris,Female,45,Family,Northeast,PA,Philadelphia,2021-08-17
+CUST-1239,Jessica Martinez,Female,42,Family,South,TX,Dallas,2022-08-19
+CUST-1240,Nancy Smith,Female,36,Family,South,TX,Houston,2024-12-01
+CUST-1241,Elizabeth Johnson,Female,43,Individual,South,TX,Houston,2022-04-01
+CUST-1242,Barbara White,Male,73,Family,South,FL,Miami,2023-07-17
+CUST-1243,Steven Ramirez,Male,75,Family,West,CA,San Francisco,2023-10-07
+CUST-1244,Sandra Wilson,Female,71,Individual,Northeast,NY,New York,2022-05-07
+CUST-1245,Kenneth Lopez,Female,56,Family,South,FL,Miami,2024-12-15
+CUST-1246,Andrew Brown,Female,67,Individual,South,GA,Atlanta,2024-11-15
+CUST-1247,Michelle Lee,Female,65,Family,Midwest,OH,Columbus,2024-05-24
+CUST-1248,David Williams,Female,21,Family,Midwest,IL,Chicago,2023-09-24
+CUST-1249,Matthew Smith,Female,71,Family,Midwest,IL,Chicago,2022-11-24
+CUST-1250,Daniel Hernandez,Male,26,Individual,West,CA,San Francisco,2022-03-05
+CUST-1251,Jennifer Thompson,Male,39,Individual,South,TX,Houston,2021-06-05
+CUST-1252,Steven Garcia,Female,53,Individual,South,TX,Houston,2023-10-02
+CUST-1253,Joseph Davis,Female,46,Small Business,Midwest,IL,Chicago,2023-10-28
+CUST-1254,Jessica Johnson,Female,29,Family,South,TX,Dallas,2023-07-26
+CUST-1255,Donna Rodriguez,Male,58,Family,Northeast,PA,Philadelphia,2022-12-03
+CUST-1256,Sandra Jones,Female,55,Small Business,West,WA,Seattle,2022-01-28
+CUST-1257,Paul Lee,Female,27,Small Business,South,TX,Dallas,2024-05-08
+CUST-1258,Jessica Robinson,Female,35,Family,West,CA,San Francisco,2023-04-05
+CUST-1259,Joseph Hernandez,Female,66,Individual,South,TX,Houston,2024-12-13
+CUST-1260,Patricia Garcia,Female,31,Individual,South,GA,Atlanta,2023-12-29
+CUST-1261,Thomas Thompson,Female,48,Individual,South,FL,Miami,2024-04-07
+CUST-1262,Sarah Clark,Female,30,Family,Midwest,IL,Chicago,2023-03-15
+CUST-1263,Nancy Brown,Female,43,Family,Midwest,IL,Chicago,2023-01-06
+CUST-1264,Elizabeth Thomas,Female,48,Family,West,CA,San Francisco,2023-09-21
+CUST-1265,Kimberly Jones,Male,31,Small Business,Northeast,NY,New York,2021-02-28
+CUST-1266,Elizabeth Johnson,Male,50,Family,South,TX,Dallas,2023-07-17
+CUST-1267,Christopher Rodriguez,Female,57,Small Business,West,CA,Los Angeles,2023-01-13
+CUST-1268,Joseph Sanchez,Female,76,Individual,South,TX,Dallas,2022-04-28
+CUST-1269,Barbara Clark,Male,60,Small Business,South,FL,Miami,2021-08-03
+CUST-1270,Paul Williams,Male,77,Individual,South,TX,Dallas,2023-04-27
+CUST-1271,Richard Miller,Female,62,Small Business,West,CA,San Francisco,2023-05-15
+CUST-1272,Kenneth Clark,Male,41,Family,West,WA,Seattle,2023-03-19
+CUST-1273,Sarah Hernandez,Male,43,Individual,Northeast,PA,Philadelphia,2024-09-30
+CUST-1274,Anthony Moore,Female,48,Individual,Northeast,PA,Philadelphia,2023-09-29
+CUST-1275,Sandra Johnson,Male,60,Individual,South,TX,Houston,2022-03-10
+CUST-1276,Mary Garcia,Male,47,Family,Northeast,PA,Philadelphia,2021-03-24
+CUST-1277,Susan Ramirez,Male,68,Individual,West,CO,Denver,2024-04-23
+CUST-1278,Matthew Sanchez,Male,43,Small Business,West,WA,Seattle,2021-04-25
+CUST-1279,Kenneth Harris,Male,24,Family,South,TX,Houston,2022-05-29
+CUST-1280,David Davis,Female,26,Individual,West,CA,San Francisco,2021-01-08
+CUST-1281,Robert Ramirez,Female,52,Small Business,South,TX,Dallas,2023-11-18
+CUST-1282,Sandra Miller,Female,74,Family,West,CA,Los Angeles,2022-10-19
+CUST-1283,Nancy Smith,Male,70,Family,West,WA,Seattle,2023-09-14
+CUST-1284,Donna Martin,Male,54,Family,West,CO,Denver,2022-08-08
+CUST-1285,Linda Thompson,Female,64,Family,West,AZ,Phoenix,2021-06-02
+CUST-1286,William Miller,Female,68,Individual,Midwest,IL,Chicago,2021-11-24
+CUST-1287,Jennifer Wilson,Female,69,Individual,South,GA,Atlanta,2021-11-05
+CUST-1288,Karen Perez,Female,66,Individual,Midwest,IL,Chicago,2022-04-21
+CUST-1289,Sarah Lee,Female,52,Individual,West,CO,Denver,2022-07-17
+CUST-1290,Robert Williams,Male,55,Family,South,FL,Miami,2021-03-06
+CUST-1291,Donald Anderson,Female,30,Individual,South,GA,Atlanta,2024-06-03
+CUST-1292,Patricia Martinez,Female,61,Family,West,AZ,Phoenix,2021-09-06
+CUST-1293,Richard Williams,Female,57,Individual,West,CA,Los Angeles,2023-08-14
+CUST-1294,Susan Perez,Male,22,Family,Northeast,MA,Boston,2022-09-13
+CUST-1295,Paul Taylor,Male,55,Individual,West,CA,Los Angeles,2021-02-15
+CUST-1296,Emily Johnson,Female,63,Family,South,TX,Houston,2022-07-24
+CUST-1297,Thomas Thompson,Female,22,Family,Northeast,PA,Philadelphia,2021-09-28
+CUST-1298,Lisa Lewis,Female,38,Small Business,West,AZ,Phoenix,2021-01-11
+CUST-1299,Steven Taylor,Female,27,Family,South,TX,Houston,2024-10-11
+CUST-1300,Kimberly Gonzalez,Female,77,Family,West,CO,Denver,2023-11-30
+CUST-1301,Barbara Perez,Female,69,Individual,Midwest,IL,Chicago,2022-12-11
+CUST-1302,John Jones,Male,69,Individual,Northeast,PA,Philadelphia,2021-08-18
+CUST-1303,Christopher Thompson,Female,34,Family,Midwest,OH,Columbus,2023-06-05
+CUST-1304,Anthony White,Male,63,Small Business,West,CO,Denver,2022-04-15
+CUST-1305,Joseph Perez,Male,55,Family,West,CA,San Francisco,2022-09-14
+CUST-1306,John Brown,Female,44,Family,West,WA,Seattle,2021-02-20
+CUST-1307,Sandra Jackson,Female,33,Individual,Northeast,MA,Boston,2021-04-22
+CUST-1308,David Jones,Female,66,Family,West,AZ,Phoenix,2021-10-08
+CUST-1309,Jessica Moore,Male,35,Individual,West,CA,San Francisco,2024-06-20
+CUST-1310,Robert Johnson,Female,29,Family,South,TX,Houston,2021-12-02
+CUST-1311,Donald Lewis,Male,31,Individual,Northeast,NY,New York,2024-06-11
+CUST-1312,Michelle Hernandez,Male,27,Small Business,West,CA,San Francisco,2022-08-15
+CUST-1313,Elizabeth Garcia,Female,48,Individual,South,TX,Houston,2024-07-11
+CUST-1314,Kenneth Robinson,Male,77,Family,Midwest,OH,Columbus,2024-05-03
+CUST-1315,Thomas Johnson,Female,54,Small Business,West,AZ,Phoenix,2021-12-21
+CUST-1316,Mark Miller,Male,55,Family,Midwest,OH,Columbus,2021-05-23
+CUST-1317,Matthew Jackson,Male,50,Family,West,CO,Denver,2021-03-20
+CUST-1318,Betty Robinson,Male,66,Family,West,CA,San Francisco,2024-09-08
+CUST-1319,Donna Robinson,Male,68,Small Business,West,WA,Seattle,2023-02-25
+CUST-1320,Ashley Harris,Male,70,Family,South,GA,Atlanta,2023-10-31
+CUST-1321,Richard Lopez,Female,71,Family,West,CA,Los Angeles,2023-04-09
+CUST-1322,Lisa Jackson,Female,39,Family,South,GA,Atlanta,2022-10-12
+CUST-1323,David Lee,Male,54,Individual,West,AZ,Phoenix,2022-02-05
+CUST-1324,Betty Lewis,Male,63,Individual,Midwest,OH,Columbus,2021-05-14
+CUST-1325,Emily Anderson,Female,51,Small Business,West,AZ,Phoenix,2021-03-23
+CUST-1326,Elizabeth Johnson,Female,24,Small Business,West,AZ,Phoenix,2024-06-16
+CUST-1327,Anthony Jones,Female,67,Individual,Midwest,OH,Columbus,2024-04-28
+CUST-1328,Thomas Davis,Male,36,Individual,Midwest,IL,Chicago,2022-04-28
+CUST-1329,Emily Brown,Male,21,Individual,South,GA,Atlanta,2024-09-09
+CUST-1330,James Rodriguez,Male,32,Family,Midwest,IL,Chicago,2024-03-06
+CUST-1331,Sarah Thompson,Female,33,Family,South,TX,Houston,2023-03-03
+CUST-1332,Richard Wilson,Female,75,Individual,Northeast,NY,New York,2022-12-29
+CUST-1333,Susan Jackson,Female,40,Family,South,GA,Atlanta,2023-10-05
+CUST-1334,Lisa Taylor,Male,47,Family,Midwest,IL,Chicago,2021-01-16
+CUST-1335,Robert Thomas,Male,77,Individual,Midwest,IL,Chicago,2024-07-18
+CUST-1336,Kimberly Thomas,Male,41,Small Business,Northeast,MA,Boston,2022-08-13
+CUST-1337,Joseph Miller,Male,24,Family,South,TX,Houston,2024-07-05
+CUST-1338,Christopher Martin,Male,74,Individual,South,FL,Miami,2021-03-05
+CUST-1339,Jennifer Jackson,Male,51,Small Business,South,TX,Dallas,2022-12-11
+CUST-1340,Thomas Perez,Male,29,Small Business,South,FL,Miami,2022-02-07
+CUST-1341,Patricia Clark,Female,45,Individual,South,TX,Dallas,2023-12-18
+CUST-1342,Kenneth Smith,Female,62,Individual,Northeast,MA,Boston,2022-05-27
+CUST-1343,Emily Lewis,Male,68,Family,Midwest,OH,Columbus,2021-02-13
+CUST-1344,Mark Anderson,Male,58,Small Business,West,WA,Seattle,2022-05-31
+CUST-1345,Barbara Clark,Female,75,Individual,West,CA,Los Angeles,2024-09-14
+CUST-1346,Steven Gonzalez,Female,44,Individual,South,TX,Dallas,2023-09-03
+CUST-1347,James Taylor,Male,41,Individual,South,GA,Atlanta,2021-07-23
+CUST-1348,Kenneth Jones,Male,50,Individual,South,TX,Houston,2024-08-01
+CUST-1349,Jennifer Perez,Female,77,Individual,Midwest,OH,Columbus,2024-06-01
+CUST-1350,Andrew Lewis,Male,39,Individual,Northeast,NY,New York,2024-08-29

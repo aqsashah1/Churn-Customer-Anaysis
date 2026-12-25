@@ -1,0 +1,7 @@
+Plan_ID,Plan_Name,Service_Category,Connection_Type,Monthly_Fee,Service_Cost,Standard_Term_Months
+PLN-101,Basic Mobile 50GB,Mobile,Postpaid,$35.00,$12.00,12
+PLN-102,Unlimited Mobile 5G,Mobile,Postpaid,$65.00,$22.00,24
+PLN-103,Fiber Home 300Mbps,Internet,Fiber Optic,$75.00,$28.00,12
+PLN-104,Fiber Giga 1Gbps,Internet,Fiber Optic,$105.00,$38.00,24
+PLN-105,DSL Standard 50Mbps,Internet,DSL,$49.00,$20.00,12
+PLN-106,Triple Play Bundle,Bundle,Fiber + TV + Voice,$135.00,$48.00,24
